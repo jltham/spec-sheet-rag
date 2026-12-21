@@ -1,8 +1,9 @@
 # Gold answers: review sheet
 
 Draft answers for all 86 questions are in `eval/questions.jsonl` (fields `status`, `gold_answer`, `gold_sources`,
-`gold_value`, `required_caveat`). They were written from the pinned corpus only. Every page citation was
-checked against the extracted text; the MLPerf answers are computed from `corpus/derived/mlperf.csv`.
+`gold_value`, `required_caveat`). They were written from the pinned corpus only. For direct-lookup answers, the gold number was checked automatically
+against the cited page text; the AMD tables were also checked against the rendered PDF pages. MLPerf answers are
+computed from `corpus/derived/mlperf.csv`. Everything else still needs your check.
 
 Status mix: answer 35, derived 19, partial 10, refuse 22.
 
