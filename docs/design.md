@@ -31,8 +31,26 @@ Questions an infra buyer or ML engineer actually asks when comparing accelerator
   (chip, metric, precision, sparsity flag, value, unit, power definition, source page). Numeric/derived questions go
   to the table via a tool call; prose questions go to B. Arithmetic is done in code, never by the model.
 
-Hypothesis to test: C beats B on derived/compare questions by a wide margin and ties on lookup, at the cost of an
-extraction step that itself needs to be evaluated.
+### B vs C in one example
+
+*"Which chip has the best dense FP8 TFLOPS per watt under 700 W?"*
+
+- **B** retrieves the top 5-10 chunks and asks the model to work it out. To answer correctly it would need the
+  FP8 row *and* the power row for every chip in the corpus (15+ chips, 30+ chunks), so some chips are simply never
+  seen. The model then divides numbers in its head and has to notice which figures are sparse.
+- **C** has already turned every datasheet into rows like
+  `(chip, metric=fp8_tflops, sparsity=dense, value, unit, power_basis=TBP, source=doc p.3)`.
+  The question becomes a filter + division in code over *all* chips, and the model only writes the answer and cites
+  the rows. The normalisation policy (decision D1) lives in code where it can be tested.
+
+What C costs: an extraction step that can be wrong silently and confidently (one misread table cell poisons every
+answer that uses it), a schema that must anticipate the metrics people ask about, and no help on prose questions
+("what does Groq mean by deterministic execution?"). So the extraction gets its own eval: field-level accuracy
+against a hand-checked sample.
+
+Expected pattern: C wins clearly on questions that need **every** chip (rank, filter, "best under X W"), roughly ties
+on single lookups, and B wins or ties on prose/definition questions. The router that decides table vs text is a new
+failure point.
 
 ## 4. Eval design
 

@@ -1,5 +1,30 @@
 # Decisions
 
 Each entry: the decision, the alternatives, the author's reasoning, and what evidence would change it.
+Reasoning fields marked _(author)_ are for Jin Lin to fill in their own words.
 
-_(none yet)_
+## D1. Inconsistent power and FLOPS definitions: normalise where possible, always caveat (2026-12-21)
+- Alternatives: refuse to compare; answer with caveat only; normalise silently.
+- Decision: normalise to a common basis where the sources allow it (dense not sparse FLOPS, per-chip not
+  per-board/superchip power), compute in code, and state the caveat and the basis in every answer.
+  Where normalisation is impossible (e.g. only a system-level power figure exists), say so instead of guessing.
+- Reasoning: _(author)_
+- Would change if: _(author)_
+
+## D2. Gold set: Claude drafts candidates, author shortlists and labels (2026-12-21)
+- Candidates in `docs/gold-candidates.md`. Gold answers are filled from the pinned corpus, not from model memory.
+
+## D3. Corpus: all public AI accelerators, including startups (2026-12-21)
+- NVIDIA, AMD, Intel Gaudi, Google TPU, AWS Trainium/Inferentia, Cerebras, Groq, SambaNova, Rebellions,
+  FuriosaAI, Qualcomm Cloud AI, and similar. Public documents only.
+- Consequence: architectures differ wildly (wafer-scale, SRAM-only, dataflow). "Per chip" and "memory capacity"
+  stop meaning the same thing across vendors, which makes the definitional-trap questions richer.
+- Reasoning: _(author)_
+
+## D4. Answering model: run both local (M4, 32 GB) and API, report both (2026-12-21)
+
+## D5. Success bar (2026-12-21)
+- >= 90% numeric accuracy on the frozen test set, and 0 confident wrong answers on should-refuse items.
+
+## D6. Architecture B vs C: pending the author's prediction
+- See the explanation in `docs/design.md` section 3.
