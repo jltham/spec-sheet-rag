@@ -13,6 +13,10 @@ Reasoning fields marked _(author)_ are for Jin Lin to fill in their own words.
 
 ## D2. Gold set: Claude drafts candidates, author shortlists and labels (2026-12-21)
 - Candidates in `docs/gold-candidates.md`. Gold answers are filled from the pinned corpus, not from model memory.
+- Shortlist (2026-12-21): 86 of 90 kept. Dropped #3, #4, #10, #66. Edited #7 and #13 so the model variant and
+  dense/sparse basis are explicit (author's rule: a numeric question must pin down what is being measured).
+- Split: stratified by type, seed 20261221, 44 dev / 42 test, in `eval/questions.jsonl`. Test items are frozen:
+  not used for prompt or retrieval tuning.
 
 ## D3. Corpus: all public AI accelerators, including startups (2026-12-21)
 - NVIDIA, AMD, Intel Gaudi, Google TPU, AWS Trainium/Inferentia, Cerebras, Groq, SambaNova, Rebellions,

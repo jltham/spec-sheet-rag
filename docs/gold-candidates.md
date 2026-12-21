@@ -18,13 +18,13 @@ P prose/definition, R should refuse or correct the premise.
 | 4 | L | How many cores does the Cerebras WSE-3 have, and how much on-chip memory? | Wafer-scale numbers, large magnitudes | X |
 | 5 | L | What is the TDP of the FuriosaAI RNGD card? | Startup datasheet, short PDF | K |
 | 6 | L | What memory type and capacity does the Qualcomm Cloud AI 100 Ultra use? | LPDDR not HBM | K |
-| 7 | L | What is the BF16 peak throughput of Intel Gaudi 3? | Matrix vs vector engine figures | E, make sure model (or whether dense or sparse) is specified |
+| 7 | L | What is the peak dense BF16 matrix-engine throughput of the Intel Gaudi 3 OAM accelerator? | Matrix vs vector engine figures; form factor and dense specified | E (done) |
 | 8 | L | What interconnect bandwidth does a single Google TPU (latest public generation) chip have? | Google publishes on web pages, not PDFs | K |
 | 9 | L | What is the HBM capacity of AWS Trainium2? | Vendor blog/docs rather than datasheet | K |
 | 10 | L | Which process node is the Rebellions REBEL / ATOM chip built on? | Non-numeric spec lookup | X |
 | 11 | L | What is the NVLink bandwidth per GPU on B200? | Bidirectional vs unidirectional ambiguity | K |
 | 12 | L | How many SN40L RDUs are in a SambaNova node, and how much memory per node? | Node-level vs chip-level specs | K |
-| 13 | L | What is the FP8 dense throughput of the MI355X? | Newest generation; check corpus freshness | E, make sure model (or whether dense or sparse) is specified |
+| 13 | L | What is the peak FP8 throughput of the AMD Instinct MI355X without sparsity? | Newest generation; model and dense specified | E (done) |
 | 14 | L | What is the PCIe generation and lane count on the Qualcomm Cloud AI 100? | Low-salience table row | K |
 | 15 | L | What is the max power of a Cerebras CS-3 system? | System power, not chip | K |
 | 16 | C | Compare HBM bandwidth of H200, MI325X and Gaudi 3. | 3 docs, 3 table layouts | K |
