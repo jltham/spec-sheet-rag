@@ -26,5 +26,9 @@ Reasoning fields marked _(author)_ are for Jin Lin to fill in their own words.
 ## D5. Success bar (2026-12-21)
 - >= 90% numeric accuracy on the frozen test set, and 0 confident wrong answers on should-refuse items.
 
-## D6. Architecture B vs C: pending the author's prediction
+## D6. Prediction before measuring: C beats B on all-chip questions, conditional on extraction accuracy (2026-12-21)
+- Prediction (recorded before any code): C wins clearly on rank/filter/"best under X W" questions, roughly ties B on
+  single lookups, loses slightly on prose. The author's condition: this only holds if the extracted spec table is
+  correct, so extraction accuracy is a first-class metric, measured field by field against a hand-checked sample,
+  and reported next to the end-to-end numbers. C is not assumed correct; it has to earn it.
 - See the explanation in `docs/design.md` section 3.
