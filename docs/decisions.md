@@ -36,3 +36,15 @@ Reasoning fields marked _(author)_ are for Jin Lin to fill in their own words.
   correct, so extraction accuracy is a first-class metric, measured field by field against a hand-checked sample,
   and reported next to the end-to-end numbers. C is not assumed correct; it has to earn it.
 - See the explanation in `docs/design.md` section 3.
+
+## D7. Source tiers: vendor documents plus vendor-authored papers (2026-12-21)
+- Alternatives: vendor documents only (more questions become "not stated"); also third-party press/analyst
+  spec sheets (more coverage, conflicting and sometimes wrong numbers).
+- Decision: tier 1 = the vendor's own web pages, datasheets, whitepapers and press releases; tier 2 = papers and
+  conference slides written by the vendor (e.g. Hot Chips). No third-party sources. Answers state the tier of every
+  number they use.
+- Why it mattered: vendor pages omit facts the question set relies on (Groq SRAM size; NVIDIA publishes B200 figures
+  only per 8-GPU system), and Groq's product briefs and ISCA paper now return 404 on groq.com.
+- Already found: Cerebras's own pages disagree with each other (chip page "250 petaflops", WSE-3 press release
+  "125 petaflops"). Candidate for a definitional-trap gold item.
+- Reasoning: _(author)_
