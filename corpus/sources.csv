@@ -8,6 +8,8 @@ amd-mi355x-brochure,AMD,1,pdf,https://www.amd.com/content/dam/amd/en/documents/i
 aws-trainium2-arch,AWS,1,web,https://awsdocs-neuron.readthedocs-hosted.com/en/v2.25.0/general/arch/neuron-hardware/trainium2.html
 aws-trn2-instances,AWS,1,web,https://aws.amazon.com/ec2/instance-types/trn2/
 cerebras-chip-page,Cerebras,1,render,https://www.cerebras.ai/chip
+cerebras-cs3-datasheet,Cerebras,1,pdf,https://cdn.sanity.io/files/e4qjo92p/production/864133620041e5af418074842e42a669c137fa23.pdf
+cerebras-wafer-scale-whitepaper,Cerebras,1,pdf,https://cdn.sanity.io/files/e4qjo92p/production/2d7fa58e3b820715664bcf42097e86c05070c161.pdf
 cerebras-wse3-press-release,Cerebras,1,render,https://www.cerebras.ai/press-release/cerebras-announces-third-generation-wafer-scale-engine
 cerebras-hotchips2024-slides,Cerebras,2,pdf,https://www.hc2024.hotchips.org/assets/program/conference/day2/72_HC2024.Cerebras.Sean.v03.final.pdf
 furiosa-rngd-datasheet,FuriosaAI,1,pdf,https://cdn.prod.website-files.com/69289524195a1f9e06ade49b/6979171827e7b80294ca6913_4b1b72a5b8212206153cb0e1a2ea346b_fai-datasheetRNGD-19-v1.1-A4-CMYK.pdf
@@ -19,6 +21,7 @@ groq-inside-the-lpu-blog,Groq,1,render,https://groq.com/blog/inside-the-lpu-deco
 groq-hotchips34-slides,Groq,2,pdf,https://hc34.hotchips.org/assets/program/conference/day2/Machine%20Learning/HotChips34%20-%20Groq%20-%20Abts%20-%20final.pdf
 intel-gaudi3-cluster-whitepaper,Intel,1,pdf,https://cdrdv2-public.intel.com/833842/gaudi-3-ai-accelerator-cluster-ref-design-white-paper.pdf
 intel-gaudi3-pcie-brief,Intel,1,pdf,https://cdrdv2-public.intel.com/817488/Gaudi%203%20PCIe%20Product%20Brief_RB_1_V6.pdf
+intel-gaudi3-hotchips2024-slides,Intel,2,pdf,https://www.hc2024.hotchips.org/assets/program/conference/day1/60_HC2024.Intel.RomanKaplan.Gaudi3-0826.pdf
 mlperf-inf-v6.0-summary,MLCommons,1,json,https://raw.githubusercontent.com/mlcommons/inference_results_v6.0/main/summary_results.json
 mlperf-inf-v6.1-summary,MLCommons,1,csv,https://raw.githubusercontent.com/mlcommons/inference_results_v6.1/main/summary.csv
 nvidia-blackwell-arch-page,NVIDIA,1,web,https://www.nvidia.com/en-us/data-center/technologies/blackwell-architecture.md

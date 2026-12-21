@@ -1,0 +1,1013 @@
+round,submitter,availability,division,system,accelerator,total_accelerators,model,scenario,result,units,per_accelerator,has_power,count_mismatch,source
+v6.0,AMD,available,closed,87xMI355X_22xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,88,llama2-70b-99,Interactive,785522.0,Tokens/s,8926.386,False,True,mlperf-inf-v6.0-summary
+v6.0,AMD,available,closed,87xMI355X_22xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,88,llama2-70b-99,Offline,1042110.0,Tokens/s,11842.159,False,True,mlperf-inf-v6.0-summary
+v6.0,AMD,available,closed,87xMI355X_22xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,88,llama2-70b-99,Server,1016380.0,Tokens/s,11549.773,False,True,mlperf-inf-v6.0-summary
+v6.0,AMD,available,closed,87xMI355X_22xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,88,llama2-70b-99.9,Interactive,785522.0,Tokens/s,8926.386,False,True,mlperf-inf-v6.0-summary
+v6.0,AMD,available,closed,87xMI355X_22xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,88,llama2-70b-99.9,Offline,1042110.0,Tokens/s,11842.159,False,True,mlperf-inf-v6.0-summary
+v6.0,AMD,available,closed,87xMI355X_22xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,88,llama2-70b-99.9,Server,1016380.0,Tokens/s,11549.773,False,True,mlperf-inf-v6.0-summary
+v6.0,AMD,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Offline,95004.0,Tokens/s,11875.5,False,False,mlperf-inf-v6.0-summary
+v6.0,AMD,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Server,82136.1,Tokens/s,10267.013,False,False,mlperf-inf-v6.0-summary
+v6.0,AMD,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99,Interactive,73608.2,Tokens/s,9201.025,False,False,mlperf-inf-v6.0-summary
+v6.0,AMD,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99,Offline,103480.0,Tokens/s,12935.0,False,False,mlperf-inf-v6.0-summary
+v6.0,AMD,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99,Server,100282.0,Tokens/s,12535.25,False,False,mlperf-inf-v6.0-summary
+v6.0,AMD,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Interactive,73608.2,Tokens/s,9201.025,False,False,mlperf-inf-v6.0-summary
+v6.0,AMD,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Offline,103480.0,Tokens/s,12935.0,False,False,mlperf-inf-v6.0-summary
+v6.0,AMD,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Server,100282.0,Tokens/s,12535.25,False,False,mlperf-inf-v6.0-summary
+v6.0,AMD,available,closed,94xMI355X_24xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,96,gpt-oss-120b,Offline,1031070.0,Tokens/s,10740.312,False,True,mlperf-inf-v6.0-summary
+v6.0,AMD,available,closed,94xMI355X_24xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,96,gpt-oss-120b,Server,900054.0,Tokens/s,9375.562,False,True,mlperf-inf-v6.0-summary
+v6.0,ASUSTeK,available,closed,ESC8000A_E13P_RTX_PRO_6000_PCIE_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99,Interactive,6238.12,Tokens/s,779.765,False,False,mlperf-inf-v6.0-summary
+v6.0,ASUSTeK,available,closed,ESC8000A_E13P_RTX_PRO_6000_PCIE_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99,Offline,27812.9,Tokens/s,3476.613,False,False,mlperf-inf-v6.0-summary
+v6.0,ASUSTeK,available,closed,ESC8000A_E13P_RTX_PRO_6000_PCIE_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99,Server,28038.5,Tokens/s,3504.812,False,False,mlperf-inf-v6.0-summary
+v6.0,ASUSTeK,available,closed,ESC8000A_E13P_RTX_PRO_6000_PCIE_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama3.1-8b,Interactive,34241.0,Tokens/s,4280.125,False,False,mlperf-inf-v6.0-summary
+v6.0,ASUSTeK,available,closed,ESC8000A_E13P_RTX_PRO_6000_PCIE_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama3.1-8b,Offline,48791.0,Tokens/s,6098.875,False,False,mlperf-inf-v6.0-summary
+v6.0,ASUSTeK,available,closed,ESC8000A_E13P_RTX_PRO_6000_PCIE_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama3.1-8b,Server,48531.3,Tokens/s,6066.413,False,False,mlperf-inf-v6.0-summary
+v6.0,ASUSTeK,available,closed,ESC8000A_E13P_RTX_PRO_6000_PCIE_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,whisper,Offline,18338.3,Samples/s,2292.287,False,False,mlperf-inf-v6.0-summary
+v6.0,ASUSTeK,available,closed,ESC8000_E12P_RTX_PRO_6000_PCIE_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99,Interactive,6262.63,Tokens/s,782.829,False,False,mlperf-inf-v6.0-summary
+v6.0,ASUSTeK,available,closed,ESC8000_E12P_RTX_PRO_6000_PCIE_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99,Offline,27730.1,Tokens/s,3466.262,False,False,mlperf-inf-v6.0-summary
+v6.0,ASUSTeK,available,closed,ESC8000_E12P_RTX_PRO_6000_PCIE_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99,Server,27113.8,Tokens/s,3389.225,False,False,mlperf-inf-v6.0-summary
+v6.0,ASUSTeK,available,closed,ESC8000_E12P_RTX_PRO_6000_PCIE_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama3.1-8b,Offline,48613.8,Tokens/s,6076.725,False,False,mlperf-inf-v6.0-summary
+v6.0,ASUSTeK,available,closed,ESC8000_E12P_RTX_PRO_6000_PCIE_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama3.1-8b,Server,47581.0,Tokens/s,5947.625,False,False,mlperf-inf-v6.0-summary
+v6.0,ASUSTeK,available,closed,XA_NB3I-E12_B300x8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Interactive,26005.8,Tokens/s,3250.725,False,False,mlperf-inf-v6.0-summary
+v6.0,ASUSTeK,available,closed,XA_NB3I-E12_B300x8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Offline,110077.0,Tokens/s,13759.625,False,False,mlperf-inf-v6.0-summary
+v6.0,ASUSTeK,available,closed,XA_NB3I-E12_B300x8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Server,100656.0,Tokens/s,12582.0,False,False,mlperf-inf-v6.0-summary
+v6.0,ASUSTeK,available,closed,XA_NB3I-E12_B300x8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99,Offline,109625.0,Tokens/s,13703.125,False,False,mlperf-inf-v6.0-summary
+v6.0,ASUSTeK,available,closed,XA_NB3I-E12_B300x8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99,Server,102186.0,Tokens/s,12773.25,False,False,mlperf-inf-v6.0-summary
+v6.0,ASUSTeK,available,closed,XA_NB3I-E12_B300x8_TRT,NVIDIA B300-SXM-270GB,8,llama3.1-8b,Offline,166745.0,Tokens/s,20843.125,False,False,mlperf-inf-v6.0-summary
+v6.0,ASUSTeK,available,closed,XA_NB3I-E12_B300x8_TRT,NVIDIA B300-SXM-270GB,8,llama3.1-8b,Server,148067.0,Tokens/s,18508.375,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,C240M8_1_node_2S_GNR_86C,,0,llama3.1-8b,Offline,806.105,Tokens/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,C240M8_1_node_2S_GNR_86C,,0,llama3.1-8b,Server,258.538,Tokens/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,C240M8_1_node_2S_GNR_86C,,0,rgat,Offline,14283.5,Samples/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,C240M8_1_node_2S_GNR_86C,,0,whisper,Offline,1422.99,Samples/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,C845A_M8_H200NVL_141GBx8_TRT,NVIDIA H200-NVL-141GB,8,whisper,Offline,30195.2,Samples/s,3774.4,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,C845A_M8_RTXPro6000_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,whisper,Offline,18265.2,Samples/s,2283.15,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,C880A_M8_B300_288GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Offline,69251.4,Tokens/s,8656.425,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,C880A_M8_B300_288GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Server,58553.3,Tokens/s,7319.163,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,C880A_M8_B300_288GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Offline,111496.0,Tokens/s,13937.0,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,C880A_M8_B300_288GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Server,110655.0,Tokens/s,13831.875,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,C880A_M8_B300_288GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99,Offline,115730.0,Tokens/s,14466.25,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,C880A_M8_B300_288GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99,Server,114504.0,Tokens/s,14313.0,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,C880A_M8_B300_288GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama3.1-405b,Offline,1971.11,Tokens/s,246.389,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,C880A_M8_B300_288GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama3.1-405b,Server,1445.7,Tokens/s,180.713,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,C880A_M8_B300_288GBx8_TRT,NVIDIA B300-SXM-270GB,8,wan-2.2-t2v-a14b,Offline,0.0573123,Samples/s,0.007,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,C880A_M8_B300_288GBx8_TRT,NVIDIA B300-SXM-270GB,8,wan-2.2-t2v-a14b,SingleStream,21.425919695,Latency (s),2.678,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,Cisco_UCS_16xMI350x,AMD Instinct MI350X 288GB HBM3e,16,llama2-70b-99,Interactive,103633.0,Tokens/s,6477.062,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,Cisco_UCS_16xMI350x,AMD Instinct MI350X 288GB HBM3e,16,llama2-70b-99,Offline,159932.0,Tokens/s,9995.75,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,Cisco_UCS_16xMI350x,AMD Instinct MI350X 288GB HBM3e,16,llama2-70b-99,Server,153022.0,Tokens/s,9563.875,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,Cisco_UCS_8xMI350x,AMD Instinct MI350X 288GB HBM3e,8,llama2-70b-99,Interactive,51616.6,Tokens/s,6452.075,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,Cisco_UCS_8xMI350x,AMD Instinct MI350X 288GB HBM3e,8,llama2-70b-99,Offline,78936.7,Tokens/s,9867.087,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,Cisco_UCS_8xMI350x,AMD Instinct MI350X 288GB HBM3e,8,llama2-70b-99,Server,76617.4,Tokens/s,9577.175,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,X210M8_X580P_H200NVL_141GBx4_TRT,NVIDIA H200-NVL-141GB,4,llama3.1-8b,Offline,24216.6,Tokens/s,6054.15,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,X210M8_X580P_H200NVL_141GBx4_TRT,NVIDIA H200-NVL-141GB,4,llama3.1-8b,Server,25731.6,Tokens/s,6432.9,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,X210M8_X580P_H200NVL_141GBx4_TRT,NVIDIA H200-NVL-141GB,4,whisper,Offline,15338.6,Samples/s,3834.65,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,X215M8_X580P_RTXPro6000_96GBx4_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,llama2-70b-99,Offline,13529.8,Tokens/s,3382.45,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,X215M8_X580P_RTXPro6000_96GBx4_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,llama2-70b-99,Server,13029.4,Tokens/s,3257.35,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,X215M8_X580P_RTXPro6000_96GBx4_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,llama3.1-8b,Offline,24013.5,Tokens/s,6003.375,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,X215M8_X580P_RTXPro6000_96GBx4_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,llama3.1-8b,Server,23423.9,Tokens/s,5855.975,False,False,mlperf-inf-v6.0-summary
+v6.0,Cisco,available,closed,X215M8_X580P_RTXPro6000_96GBx4_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,whisper,Offline,9099.08,Samples/s,2274.77,False,False,mlperf-inf-v6.0-summary
+v6.0,CoreWeave,available,closed,GB200-NVL72_GB200-186GB_aarch64x64_TRT,NVIDIA GB200,64,deepseek-r1,Offline,468665.0,Tokens/s,7322.891,False,False,mlperf-inf-v6.0-summary
+v6.0,CoreWeave,available,closed,GB200-NVL72_GB200-186GB_aarch64x64_TRT,NVIDIA GB200,64,deepseek-r1,Server,311531.0,Tokens/s,4867.672,False,False,mlperf-inf-v6.0-summary
+v6.0,CoreWeave,available,closed,GB200-NVL72_GB200-186GB_aarch64x64_TRT,NVIDIA GB200,64,gpt-oss-120b,Offline,774539.0,Tokens/s,12102.172,False,False,mlperf-inf-v6.0-summary
+v6.0,CoreWeave,available,closed,GB200-NVL72_GB200-186GB_aarch64x64_TRT,NVIDIA GB200,64,gpt-oss-120b,Server,743550.0,Tokens/s,11617.969,False,False,mlperf-inf-v6.0-summary
+v6.0,CoreWeave,available,closed,GB300-NVL72_GB300-288GB_aarch64x64_TRT,NVIDIA GB300,64,gpt-oss-120b,Offline,910468.0,Tokens/s,14226.062,False,False,mlperf-inf-v6.0-summary
+v6.0,CoreWeave,available,closed,GB300-NVL72_GB300-288GB_aarch64x64_TRT,NVIDIA GB300,64,gpt-oss-120b,Server,956523.0,Tokens/s,14945.672,False,False,mlperf-inf-v6.0-summary
+v6.0,CoreWeave,available,closed,GB300-NVL72_GB300-288GB_aarch64x8_TRT,NVIDIA GB300,8,deepseek-r1,Offline,78564.0,Tokens/s,9820.5,False,False,mlperf-inf-v6.0-summary
+v6.0,CoreWeave,available,closed,GB300-NVL72_GB300-288GB_aarch64x8_TRT,NVIDIA GB300,8,deepseek-r1,Server,44589.7,Tokens/s,5573.712,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,1-node-2S-GNR_86C,,0,llama3.1-8b,Offline,807.675,Tokens/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,1-node-2S-GNR_86C,,0,llama3.1-8b,Server,245.63,Tokens/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,1-node-2S-GNR_86C,,0,rgat,Offline,14283.7,Samples/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,1-node-2S-GNR_86C,,0,whisper,Offline,1414.26,Samples/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,8xMI300X_2xPlatinum_8470,AMD Instinct MI300X 192GB HBM3,8,llama2-70b-99,Offline,27072.5,Tokens/s,3384.062,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,8xMI300X_2xPlatinum_8470,AMD Instinct MI300X 192GB HBM3,8,llama2-70b-99,Server,24467.7,Tokens/s,3058.463,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,8xMI300X_2xPlatinum_8470,AMD Instinct MI300X 192GB HBM3,8,llama2-70b-99.9,Offline,27072.5,Tokens/s,3384.062,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,8xMI300X_2xPlatinum_8470,AMD Instinct MI300X 192GB HBM3,8,llama2-70b-99.9,Server,24467.7,Tokens/s,3058.463,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,8xMI355X_2xEPYC_9655,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Offline,91395.5,Tokens/s,11424.438,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,8xMI355X_2xEPYC_9655,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Server,78603.5,Tokens/s,9825.438,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,8xMI355X_2xEPYC_9655,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99,Interactive,70610.8,Tokens/s,8826.35,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,8xMI355X_2xEPYC_9655,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99,Offline,100008.0,Tokens/s,12501.0,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,8xMI355X_2xEPYC_9655,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99,Server,96734.4,Tokens/s,12091.8,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,8xMI355X_2xEPYC_9655,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Interactive,70610.8,Tokens/s,8826.35,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,8xMI355X_2xEPYC_9655,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Offline,100008.0,Tokens/s,12501.0,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,8xMI355X_2xEPYC_9655,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Server,96734.4,Tokens/s,12091.8,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7740_H200_NVL_141GBx8_TRT,NVIDIA H200-NVL-141GB,8,llama2-70b-99,Interactive,16343.8,Tokens/s,2042.975,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7740_H200_NVL_141GBx8_TRT,NVIDIA H200-NVL-141GB,8,llama2-70b-99,Offline,32004.0,Tokens/s,4000.5,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7740_H200_NVL_141GBx8_TRT,NVIDIA H200-NVL-141GB,8,llama2-70b-99,Server,29084.9,Tokens/s,3635.613,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7740_H200_NVL_141GBx8_TRT,NVIDIA H200-NVL-141GB,8,llama2-70b-99.9,Interactive,16343.8,Tokens/s,2042.975,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7740_H200_NVL_141GBx8_TRT,NVIDIA H200-NVL-141GB,8,llama2-70b-99.9,Offline,32004.0,Tokens/s,4000.5,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7740_H200_NVL_141GBx8_TRT,NVIDIA H200-NVL-141GB,8,llama2-70b-99.9,Server,29084.9,Tokens/s,3635.613,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7740_H200_NVL_141GBx8_TRT,NVIDIA H200-NVL-141GB,8,llama3.1-8b,Offline,53193.6,Tokens/s,6649.2,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7740_H200_NVL_141GBx8_TRT,NVIDIA H200-NVL-141GB,8,llama3.1-8b,Server,45075.8,Tokens/s,5634.475,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7740_H200_NVL_141GBx8_TRT,NVIDIA H200-NVL-141GB,8,whisper,Offline,31969.2,Samples/s,3996.15,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7740_RTXPro6000_PCIe_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99,Offline,27034.8,Tokens/s,3379.35,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7740_RTXPro6000_PCIe_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99,Server,25524.1,Tokens/s,3190.512,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7740_RTXPro6000_PCIe_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99.9,Offline,27034.8,Tokens/s,3379.35,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7740_RTXPro6000_PCIe_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99.9,Server,25524.1,Tokens/s,3190.512,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7740_RTXPro6000_PCIe_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,whisper,Offline,18231.5,Samples/s,2278.938,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7745_RTXPro6000_PCIe_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99,Offline,26829.8,Tokens/s,3353.725,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7745_RTXPro6000_PCIe_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99,Server,25536.1,Tokens/s,3192.012,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7745_RTXPro6000_PCIe_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99.9,Offline,26829.8,Tokens/s,3353.725,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7745_RTXPro6000_PCIe_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99.9,Server,25536.1,Tokens/s,3192.012,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7745_RTXPro6000_PCIe_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama3.1-8b,Offline,49036.1,Tokens/s,6129.512,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7745_RTXPro6000_PCIe_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama3.1-8b,Server,45008.6,Tokens/s,5626.075,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7745_RTXPro6000_PCIe_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,whisper,Offline,18433.5,Samples/s,2304.188,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE9780L-B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Offline,66287.9,Tokens/s,8285.987,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE9780L-B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Server,46510.6,Tokens/s,5813.825,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE9780L-B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99,Interactive,70724.3,Tokens/s,8840.538,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE9780L-B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99,Offline,108669.0,Tokens/s,13583.625,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE9780L-B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99,Server,108392.0,Tokens/s,13549.0,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE9780L-B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Interactive,70724.3,Tokens/s,8840.538,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE9780L-B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Offline,108669.0,Tokens/s,13583.625,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE9780L-B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Server,108392.0,Tokens/s,13549.0,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE9780L_x86_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,whisper,Offline,45658.8,Samples/s,5707.35,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE9780_x86_B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,deepseek-r1,Offline,58235.4,Tokens/s,7279.425,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE9780_x86_B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,deepseek-r1,Server,40949.5,Tokens/s,5118.688,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE9780_x86_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Offline,69021.2,Tokens/s,8627.65,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE9780_x86_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Server,46513.1,Tokens/s,5814.137,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,Dell_Pro_Max_GB10x1,NVIDIA GB10,1,yolo-95,MultiStream,4891.380208,Latency (ms),4891.38,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,Dell_Pro_Max_GB10x1,NVIDIA GB10,1,yolo-95,Offline,1.74887,Samples/s,1.749,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,Dell_Pro_Max_GB10x1,NVIDIA GB10,1,yolo-95,SingleStream,611.926848,Latency (ms),611.927,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,Dell_Pro_Max_GB10x1,NVIDIA GB10,1,yolo-99,MultiStream,4891.380208,Latency (ms),4891.38,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,Dell_Pro_Max_GB10x1,NVIDIA GB10,1,yolo-99,Offline,1.74887,Samples/s,1.749,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,Dell_Pro_Max_GB10x1,NVIDIA GB10,1,yolo-99,SingleStream,611.926848,Latency (ms),611.927,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7745_L40Sx8,NVIDIA L40S,8,yolo-95,MultiStream,54.674812,Latency (ms),6.834,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7745_L40Sx8,NVIDIA L40S,8,yolo-95,Offline,153.544,Samples/s,19.193,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7745_L40Sx8,NVIDIA L40S,8,yolo-95,SingleStream,7.124808,Latency (ms),0.891,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7745_L40Sx8,NVIDIA L40S,8,yolo-99,MultiStream,54.674812,Latency (ms),6.834,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7745_L40Sx8,NVIDIA L40S,8,yolo-99,Offline,153.544,Samples/s,19.193,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7745_L40Sx8,NVIDIA L40S,8,yolo-99,SingleStream,7.124808,Latency (ms),0.891,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7745_L4x16,NVIDIA L4-PCIe-24GB,16,yolo-95,MultiStream,81.093026,Latency (ms),5.068,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7745_L4x16,NVIDIA L4-PCIe-24GB,16,yolo-95,Offline,102.232,Samples/s,6.389,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7745_L4x16,NVIDIA L4-PCIe-24GB,16,yolo-95,SingleStream,10.54864,Latency (ms),0.659,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7745_L4x16,NVIDIA L4-PCIe-24GB,16,yolo-99,MultiStream,81.093026,Latency (ms),5.068,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7745_L4x16,NVIDIA L4-PCIe-24GB,16,yolo-99,Offline,102.232,Samples/s,6.389,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell,available,closed,XE7745_L4x16,NVIDIA L4-PCIe-24GB,16,yolo-99,SingleStream,10.54864,Latency (ms),0.659,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell_MangoBoost,available,closed,8xMI300X_2xEPYC_9534_8xMI325X_2xEPYC_9655_8xMI355X_2xEPYC_9965,AMD Instinct MI300X 192GB HBM3 (x8) and AMD Instinct MI325X 256GB HBM3e (x8) and AMD Instinct MI355X 288GB HBM3e,24,llama2-70b-99,Offline,151843.0,Tokens/s,6326.792,False,True,mlperf-inf-v6.0-summary
+v6.0,Dell_MangoBoost,available,closed,8xMI300X_2xEPYC_9534_8xMI325X_2xEPYC_9655_8xMI355X_2xEPYC_9965,AMD Instinct MI300X 192GB HBM3 (x8) and AMD Instinct MI325X 256GB HBM3e (x8) and AMD Instinct MI355X 288GB HBM3e,24,llama2-70b-99,Server,141521.0,Tokens/s,5896.708,False,True,mlperf-inf-v6.0-summary
+v6.0,Dell_MangoBoost,available,closed,8xMI300X_2xEPYC_9534_8xMI325X_2xEPYC_9655_8xMI355X_2xEPYC_9965,AMD Instinct MI300X 192GB HBM3 (x8) and AMD Instinct MI325X 256GB HBM3e (x8) and AMD Instinct MI355X 288GB HBM3e,24,llama2-70b-99.9,Offline,151843.0,Tokens/s,6326.792,False,True,mlperf-inf-v6.0-summary
+v6.0,Dell_MangoBoost,available,closed,8xMI300X_2xEPYC_9534_8xMI325X_2xEPYC_9655_8xMI355X_2xEPYC_9965,AMD Instinct MI300X 192GB HBM3 (x8) and AMD Instinct MI325X 256GB HBM3e (x8) and AMD Instinct MI355X 288GB HBM3e,24,llama2-70b-99.9,Server,141521.0,Tokens/s,5896.708,False,True,mlperf-inf-v6.0-summary
+v6.0,Dell_MangoBoost,available,closed,8xMI355X_2xEPYC_9965,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99,Offline,97535.1,Tokens/s,12191.888,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell_MangoBoost,available,closed,8xMI355X_2xEPYC_9965,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99,Server,93272.4,Tokens/s,11659.05,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell_MangoBoost,available,closed,8xMI355X_2xEPYC_9965,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Offline,97535.1,Tokens/s,12191.888,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell_MangoBoost,available,closed,8xMI355X_2xEPYC_9965,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Server,93272.4,Tokens/s,11659.05,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell_MangoBoost,available,closed,8xMI355X_2xEPYC_9965_Power_Cap_1000W,AMD Instinct MI355X 288GB HBM3e (Power Cap 1000 W),8,llama2-70b-99,Offline,81870.5,Tokens/s,10233.812,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell_MangoBoost,available,closed,8xMI355X_2xEPYC_9965_Power_Cap_1000W,AMD Instinct MI355X 288GB HBM3e (Power Cap 1000 W),8,llama2-70b-99,Server,76359.5,Tokens/s,9544.938,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell_MangoBoost,available,closed,8xMI355X_2xEPYC_9965_Power_Cap_1000W,AMD Instinct MI355X 288GB HBM3e (Power Cap 1000 W),8,llama2-70b-99.9,Offline,81870.5,Tokens/s,10233.812,False,False,mlperf-inf-v6.0-summary
+v6.0,Dell_MangoBoost,available,closed,8xMI355X_2xEPYC_9965_Power_Cap_1000W,AMD Instinct MI355X 288GB HBM3e (Power Cap 1000 W),8,llama2-70b-99.9,Server,76359.5,Tokens/s,9544.938,False,False,mlperf-inf-v6.0-summary
+v6.0,GATEOverflow,available,closed,Lenovo_IdeaPad_Gaming_3_Ryzen_5_4600H-reference-gpu-pytorch_v2.5.0a0-cu126,NVIDIA GeForce GTX 1650 Ti,1,yolo-95,MultiStream,344.438863,Latency (ms),344.439,False,False,mlperf-inf-v6.0-summary
+v6.0,GATEOverflow,available,closed,Lenovo_IdeaPad_Gaming_3_Ryzen_5_4600H-reference-gpu-pytorch_v2.5.0a0-cu126,NVIDIA GeForce GTX 1650 Ti,1,yolo-95,Offline,24.187,Samples/s,24.187,False,False,mlperf-inf-v6.0-summary
+v6.0,GATEOverflow,available,closed,Lenovo_IdeaPad_Gaming_3_Ryzen_5_4600H-reference-gpu-pytorch_v2.5.0a0-cu126,NVIDIA GeForce GTX 1650 Ti,1,yolo-95,SingleStream,43.150031,Latency (ms),43.15,False,False,mlperf-inf-v6.0-summary
+v6.0,GATEOverflow,available,closed,Lenovo_IdeaPad_Gaming_3_Ryzen_5_4600H-reference-gpu-pytorch_v2.5.0a0-cu126,NVIDIA GeForce GTX 1650 Ti,1,yolo-99,MultiStream,344.438863,Latency (ms),344.439,False,False,mlperf-inf-v6.0-summary
+v6.0,GATEOverflow,available,closed,Lenovo_IdeaPad_Gaming_3_Ryzen_5_4600H-reference-gpu-pytorch_v2.5.0a0-cu126,NVIDIA GeForce GTX 1650 Ti,1,yolo-99,Offline,24.187,Samples/s,24.187,False,False,mlperf-inf-v6.0-summary
+v6.0,GATEOverflow,available,closed,Lenovo_IdeaPad_Gaming_3_Ryzen_5_4600H-reference-gpu-pytorch_v2.5.0a0-cu126,NVIDIA GeForce GTX 1650 Ti,1,yolo-99,SingleStream,43.150031,Latency (ms),43.15,False,False,mlperf-inf-v6.0-summary
+v6.0,GATEOverflow,available,closed,d986d93afc0b-nvidia-gpu-TensorRT-default_config,NVIDIA GeForce RTX 4090,2,resnet,MultiStream,0.399625,Latency (ms),0.2,False,False,mlperf-inf-v6.0-summary
+v6.0,GATEOverflow,available,closed,d986d93afc0b-nvidia-gpu-TensorRT-default_config,NVIDIA GeForce RTX 4090,2,resnet,Offline,87945.5,Samples/s,43972.75,False,False,mlperf-inf-v6.0-summary
+v6.0,GATEOverflow,available,closed,d986d93afc0b-nvidia-gpu-TensorRT-default_config,NVIDIA GeForce RTX 4090,2,resnet,SingleStream,0.303116,Latency (ms),0.152,False,False,mlperf-inf-v6.0-summary
+v6.0,GATEOverflow,available,closed,intel_spr_i9-reference-cpu-pytorch_v2.3.1-default_config,,0,yolo-95,MultiStream,843.374268,Latency (ms),,False,False,mlperf-inf-v6.0-summary
+v6.0,GATEOverflow,available,closed,intel_spr_i9-reference-cpu-pytorch_v2.3.1-default_config,,0,yolo-95,Offline,12.0652,Samples/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,GATEOverflow,available,closed,intel_spr_i9-reference-cpu-pytorch_v2.3.1-default_config,,0,yolo-95,SingleStream,90.105803,Latency (ms),,False,False,mlperf-inf-v6.0-summary
+v6.0,GATEOverflow,available,closed,intel_spr_i9-reference-cpu-pytorch_v2.3.1-default_config,,0,yolo-99,MultiStream,843.374268,Latency (ms),,False,False,mlperf-inf-v6.0-summary
+v6.0,GATEOverflow,available,closed,intel_spr_i9-reference-cpu-pytorch_v2.3.1-default_config,,0,yolo-99,Offline,12.0652,Samples/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,GATEOverflow,available,closed,intel_spr_i9-reference-cpu-pytorch_v2.3.1-default_config,,0,yolo-99,SingleStream,90.105803,Latency (ms),,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Offline,92332.2,Tokens/s,11541.525,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Server,80089.6,Tokens/s,10011.2,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99,Interactive,72547.3,Tokens/s,9068.413,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99,Offline,100310.0,Tokens/s,12538.75,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99,Server,98157.2,Tokens/s,12269.65,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Interactive,72547.3,Tokens/s,9068.413,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Offline,100310.0,Tokens/s,12538.75,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Server,98157.2,Tokens/s,12269.65,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,DLB2-CB3_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,qwen3-vl-235b-a22b,Offline,60.9525,Samples/s,15.238,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,DLB2-CB3_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,qwen3-vl-235b-a22b,Server,41.6342,Queries/s,10.409,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,G894-SD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Interactive,4934.65,Tokens/s,616.831,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,G894-SD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Offline,69617.4,Tokens/s,8702.175,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,G894-SD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Server,35552.6,Tokens/s,4444.075,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,G894-SD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Offline,107696.0,Tokens/s,13462.0,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,G894-SD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Server,106397.0,Tokens/s,13299.625,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,G894-SD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99,Interactive,65464.8,Tokens/s,8183.1,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,G894-SD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99,Offline,109343.0,Tokens/s,13667.875,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,G894-SD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99,Server,104623.0,Tokens/s,13077.875,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,G894-SD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Interactive,65464.8,Tokens/s,8183.1,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,G894-SD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Offline,109343.0,Tokens/s,13667.875,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,G894-SD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Server,104623.0,Tokens/s,13077.875,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,G894-SD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama3.1-405b,Interactive,764.655,Tokens/s,95.582,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,G894-SD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama3.1-405b,Offline,1947.91,Tokens/s,243.489,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,G894-SD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama3.1-405b,Server,1340.51,Tokens/s,167.564,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,G894-SD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama3.1-8b,Interactive,128633.0,Tokens/s,16079.125,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,G894-SD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama3.1-8b,Offline,150707.0,Tokens/s,18838.375,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,G894-SD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama3.1-8b,Server,141484.0,Tokens/s,17685.5,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,G894-SD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,wan-2.2-t2v-a14b,Offline,0.0582849,Samples/s,0.007,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,G894-SD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,wan-2.2-t2v-a14b,SingleStream,20.897894239,Latency (s),2.612,False,False,mlperf-inf-v6.0-summary
+v6.0,GigaComputing,available,closed,G894-SD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,whisper,Offline,48116.6,Samples/s,6014.575,False,False,mlperf-inf-v6.0-summary
+v6.0,Google,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,deepseek-r1,Offline,57116.9,Tokens/s,7139.613,False,False,mlperf-inf-v6.0-summary
+v6.0,Google,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,deepseek-r1,Server,41027.9,Tokens/s,5128.488,False,False,mlperf-inf-v6.0-summary
+v6.0,Google,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,dlrm-v3,Offline,10447.3,Samples/s,1305.912,False,False,mlperf-inf-v6.0-summary
+v6.0,Google,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,dlrm-v3,Server,10007.0,Queries/s,1250.875,False,False,mlperf-inf-v6.0-summary
+v6.0,Google,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,llama3.1-405b,Offline,1350.24,Tokens/s,168.78,False,False,mlperf-inf-v6.0-summary
+v6.0,Google,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,llama3.1-405b,Server,983.626,Tokens/s,122.953,False,False,mlperf-inf-v6.0-summary
+v6.0,Google,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,whisper,Offline,49327.2,Samples/s,6165.9,False,False,mlperf-inf-v6.0-summary
+v6.0,Google,available,closed,GB200-NVL72_GB200-186GB_aarch64x4_TRT,NVIDIA GB200,4,qwen3-vl-235b-a22b,Offline,42.4736,Samples/s,10.618,False,False,mlperf-inf-v6.0-summary
+v6.0,Google,available,closed,GB200-NVL72_GB200-186GB_aarch64x4_TRT,NVIDIA GB200,4,qwen3-vl-235b-a22b,Server,35.5625,Queries/s,8.891,False,False,mlperf-inf-v6.0-summary
+v6.0,Google,available,closed,GB200-NVL72_GB200-186GB_aarch64x4_TRT,NVIDIA GB200,4,whisper,Offline,22051.4,Samples/s,5512.85,False,False,mlperf-inf-v6.0-summary
+v6.0,Google,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,deepseek-r1,Offline,307874.0,Tokens/s,4276.028,False,False,mlperf-inf-v6.0-summary
+v6.0,Google,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,deepseek-r1,Server,156781.0,Tokens/s,2177.514,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL145_RTX_PRO_4500_PCIE_32GBx1_TRT_DC_TRT,NVIDIA RTX PRO 4500 Blackwell,1,llama3.1-8b,Offline,2340.75,Tokens/s,2340.75,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL145_RTX_PRO_4500_PCIE_32GBx1_TRT_DC_TRT,NVIDIA RTX PRO 4500 Blackwell,1,llama3.1-8b,Server,2081.34,Tokens/s,2081.34,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx10_TRT_10_11_0_33_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,10,mixtral-8x7b,Offline,41242.4,Tokens/s,4124.24,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx10_TRT_10_11_0_33_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,10,mixtral-8x7b,Server,39234.1,Tokens/s,3923.41,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx10_TRT_10_11_0_33_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,10,whisper,Offline,18889.4,Samples/s,1888.94,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx10_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,10,gpt-oss-120b,Offline,19040.8,Tokens/s,1904.08,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx10_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,10,gpt-oss-120b,Server,17737.6,Tokens/s,1773.76,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx10_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,10,llama2-70b-99,Offline,36710.8,Tokens/s,3671.08,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx10_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,10,llama2-70b-99,Server,35590.8,Tokens/s,3559.08,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx10_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,10,llama2-70b-99.9,Offline,36704.2,Tokens/s,3670.42,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx10_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,10,llama2-70b-99.9,Server,35522.3,Tokens/s,3552.23,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx10_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,10,llama3.1-8b,Interactive,53054.7,Tokens/s,5305.47,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx10_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,10,llama3.1-8b,Offline,60679.9,Tokens/s,6067.99,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx10_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,10,llama3.1-8b,Server,59632.7,Tokens/s,5963.27,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx8_TRT_10_11_0_33_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,mixtral-8x7b,Offline,33637.3,Tokens/s,4204.663,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx8_TRT_10_11_0_33_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,mixtral-8x7b,Server,32151.0,Tokens/s,4018.875,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx8_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,gpt-oss-120b,Offline,15189.9,Tokens/s,1898.737,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx8_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,gpt-oss-120b,Server,14258.9,Tokens/s,1782.362,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx8_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99,Offline,29908.4,Tokens/s,3738.55,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx8_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99,Server,28727.8,Tokens/s,3590.975,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx8_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99.9,Offline,29900.1,Tokens/s,3737.512,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx8_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99.9,Server,28717.1,Tokens/s,3589.637,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx8_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama3.1-8b,Interactive,44087.3,Tokens/s,5510.913,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx8_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama3.1-8b,Offline,49580.2,Tokens/s,6197.525,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx8_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama3.1-8b,Server,48794.3,Tokens/s,6099.288,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx8_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,whisper,Offline,18709.0,Samples/s,2338.625,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_ProLiant_XD685_B200_SXM_192GBx8_TRT,NVIDIA B200-SXM-180GB,8,llama2-70b-99,Interactive,61644.7,Tokens/s,7705.587,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_ProLiant_XD685_B200_SXM_192GBx8_TRT,NVIDIA B200-SXM-180GB,8,llama2-70b-99,Offline,103954.0,Tokens/s,12994.25,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_ProLiant_XD685_B200_SXM_192GBx8_TRT,NVIDIA B200-SXM-180GB,8,llama2-70b-99,Server,103635.0,Tokens/s,12954.375,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_ProLiant_XD685_B200_SXM_192GBx8_TRT,NVIDIA B200-SXM-180GB,8,llama2-70b-99.9,Interactive,61300.4,Tokens/s,7662.55,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_ProLiant_XD685_B200_SXM_192GBx8_TRT,NVIDIA B200-SXM-180GB,8,llama2-70b-99.9,Offline,104572.0,Tokens/s,13071.5,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_ProLiant_XD685_B200_SXM_192GBx8_TRT,NVIDIA B200-SXM-180GB,8,llama2-70b-99.9,Server,103627.0,Tokens/s,12953.375,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_ProLiant_XD685_B200_SXM_192GBx8_TRT,NVIDIA B200-SXM-180GB,8,llama3.1-8b,Interactive,126143.0,Tokens/s,15767.875,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_ProLiant_XD685_B200_SXM_192GBx8_TRT,NVIDIA B200-SXM-180GB,8,llama3.1-8b,Offline,152625.0,Tokens/s,19078.125,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_ProLiant_XD685_B200_SXM_192GBx8_TRT,NVIDIA B200-SXM-180GB,8,llama3.1-8b,Server,131270.0,Tokens/s,16408.75,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_ProLiant_XD685_B200_SXM_192GBx8_TRT,NVIDIA B200-SXM-180GB,8,mixtral-8x7b,Offline,126468.0,Tokens/s,15808.5,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_ProLiant_XD685_B200_SXM_192GBx8_TRT,NVIDIA B200-SXM-180GB,8,mixtral-8x7b,Server,127209.0,Tokens/s,15901.125,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_ProLiant_XD685_B200_SXM_192GBx8_TRT,NVIDIA B200-SXM-180GB,8,whisper,Offline,46033.9,Samples/s,5754.238,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_ProLiant_XD685_MI355X_288GBx8,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Offline,91846.6,Tokens/s,11480.825,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_ProLiant_XD685_MI355X_288GBx8,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Server,75354.9,Tokens/s,9419.362,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_ProLiant_XD685_MI355X_288GBx8,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99,Interactive,70954.1,Tokens/s,8869.263,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_ProLiant_XD685_MI355X_288GBx8,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99,Offline,100019.0,Tokens/s,12502.375,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_ProLiant_XD685_MI355X_288GBx8,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99,Server,95544.3,Tokens/s,11943.038,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_ProLiant_XD685_MI355X_288GBx8,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Interactive,70954.1,Tokens/s,8869.263,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_ProLiant_XD685_MI355X_288GBx8,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Offline,100019.0,Tokens/s,12502.375,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_ProLiant_XD685_MI355X_288GBx8,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Server,95544.3,Tokens/s,11943.038,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL380_RTX_PRO_4500_PCIe_32GBx5_DC_TRT,NVIDIA RTX PRO 4500 Blackwell,5,llama3.1-8b,Offline,11665.0,Tokens/s,2333.0,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL380_RTX_PRO_4500_PCIe_32GBx5_DC_TRT,NVIDIA RTX PRO 4500 Blackwell,5,llama3.1-8b,Server,11352.1,Tokens/s,2270.42,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx2_TRT_10_11_0_33_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,2,llama2-70b-99,Offline,6862.3,Tokens/s,3431.15,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx2_TRT_10_11_0_33_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,2,llama2-70b-99,Server,6662.33,Tokens/s,3331.165,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx2_TRT_10_11_0_33_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,2,llama3.1-8b,Interactive,10459.6,Tokens/s,5229.8,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx2_TRT_10_11_0_33_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,2,llama3.1-8b,Offline,12433.3,Tokens/s,6216.65,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx2_TRT_10_11_0_33_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,2,llama3.1-8b,Server,11898.8,Tokens/s,5949.4,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx2_TRT_10_11_0_33_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,2,mixtral-8x7b,Offline,8198.25,Tokens/s,4099.125,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx2_TRT_10_11_0_33_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,2,mixtral-8x7b,Server,7742.84,Tokens/s,3871.42,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx2_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,2,llama2-70b-99,Offline,6901.9,Tokens/s,3450.95,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx2_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,2,llama2-70b-99,Server,6952.97,Tokens/s,3476.485,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx2_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,2,llama2-70b-99.9,Offline,6893.36,Tokens/s,3446.68,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx2_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,2,llama2-70b-99.9,Server,6953.48,Tokens/s,3476.74,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx2_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,2,llama3.1-8b,Interactive,10589.3,Tokens/s,5294.65,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx2_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,2,llama3.1-8b,Offline,12495.2,Tokens/s,6247.6,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx2_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,2,llama3.1-8b,Server,11899.7,Tokens/s,5949.85,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx2_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,2,whisper,Offline,4712.66,Samples/s,2356.33,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx4_TRT_10_11_0_33_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,llama3.1-8b,Interactive,19991.1,Tokens/s,4997.775,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx4_TRT_10_11_0_33_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,llama3.1-8b,Offline,23265.7,Tokens/s,5816.425,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx4_TRT_10_11_0_33_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,llama3.1-8b,Server,22916.3,Tokens/s,5729.075,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx4_TRT_10_11_0_33_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,mixtral-8x7b,Offline,14828.3,Tokens/s,3707.075,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx4_TRT_10_11_0_33_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,mixtral-8x7b,Server,13846.1,Tokens/s,3461.525,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx4_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,gpt-oss-120b,Offline,7297.05,Tokens/s,1824.263,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx4_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,gpt-oss-120b,Server,6687.25,Tokens/s,1671.812,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx4_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,llama2-70b-99,Offline,13361.9,Tokens/s,3340.475,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx4_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,llama2-70b-99,Server,12822.2,Tokens/s,3205.55,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx4_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,llama2-70b-99.9,Offline,13200.3,Tokens/s,3300.075,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx4_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,llama2-70b-99.9,Server,12572.6,Tokens/s,3143.15,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx4_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,llama3.1-8b,Interactive,20118.9,Tokens/s,5029.725,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx4_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,llama3.1-8b,Offline,23556.7,Tokens/s,5889.175,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx4_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,llama3.1-8b,Server,23227.2,Tokens/s,5806.8,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL385_RTX_PRO_6000_PCIe_96GBx4_TRT_10_14_1_48_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,whisper,Offline,9228.36,Samples/s,2307.09,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL145_RTX_PRO_4500_PCIE_32GBx1_TRT_TRT,NVIDIA RTX PRO 4500 Blackwell,1,resnet,MultiStream,10.570551,Latency (ms),10.571,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL145_RTX_PRO_4500_PCIE_32GBx1_TRT_TRT,NVIDIA RTX PRO 4500 Blackwell,1,resnet,Offline,19210.7,Samples/s,19210.7,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL145_RTX_PRO_4500_PCIE_32GBx1_TRT_TRT,NVIDIA RTX PRO 4500 Blackwell,1,resnet,SingleStream,10.561798,Latency (ms),10.562,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_PROLIANT_DL145_RTX_PRO_4500_PCIE_32GBx1_TRT_TRT,NVIDIA RTX PRO 4500 Blackwell,1,whisper,Offline,916.743,Samples/s,916.743,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL380_RTX_PRO_4500_PCIe_32GBx5_TRT,NVIDIA RTX PRO 4500 Blackwell,5,resnet,MultiStream,11.077851,Latency (ms),2.216,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL380_RTX_PRO_4500_PCIe_32GBx5_TRT,NVIDIA RTX PRO 4500 Blackwell,5,resnet,Offline,94650.5,Samples/s,18930.1,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL380_RTX_PRO_4500_PCIe_32GBx5_TRT,NVIDIA RTX PRO 4500 Blackwell,5,resnet,SingleStream,10.991706,Latency (ms),2.198,False,False,mlperf-inf-v6.0-summary
+v6.0,HPE,available,closed,HPE_Proliant_DL380_RTX_PRO_4500_PCIe_32GBx5_TRT,NVIDIA RTX PRO 4500 Blackwell,5,whisper,Offline,4513.09,Samples/s,902.618,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,available,closed,1-node-2S-GNR_128C,,0,llama3.1-8b,Offline,1229.56,Tokens/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,available,closed,1-node-2S-GNR_128C,,0,llama3.1-8b,Server,471.541,Tokens/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,available,closed,1-node-2S-GNR_128C,,0,rgat,Offline,24149.8,Samples/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,available,closed,1-node-2S-GNR_128C,,0,whisper,Offline,2200.8,Samples/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,available,closed,1-node-4x-BMG-B50,Intel(R) Arc Pro(R) B50,4,llama3.1-8b,Offline,1721.84,Tokens/s,430.46,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,available,closed,1-node-4x-BMG-B50,Intel(R) Arc Pro(R) B50,4,llama3.1-8b,Server,1187.13,Tokens/s,296.783,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,available,closed,1-node-4x-BMG-B50,Intel(R) Arc Pro(R) B50,4,whisper,Offline,2112.35,Samples/s,528.087,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,available,closed,1-node-4x-BMG-B60,Intel(R) Arc Pro(R) B60,4,gpt-oss-120b,Offline,841.038,Tokens/s,210.26,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,available,closed,1-node-4x-BMG-B60,Intel(R) Arc Pro(R) B60,4,gpt-oss-120b,Server,452.191,Tokens/s,113.048,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,available,closed,1-node-4x-BMG-B60,Intel(R) Arc Pro(R) B60,4,llama2-70b-99,Offline,1697.66,Tokens/s,424.415,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,available,closed,1-node-4x-BMG-B60,Intel(R) Arc Pro(R) B60,4,llama2-70b-99,Server,1106.26,Tokens/s,276.565,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,available,closed,1-node-4x-BMG-B60,Intel(R) Arc Pro(R) B60,4,llama2-70b-99.9,Offline,1697.66,Tokens/s,424.415,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,available,closed,1-node-4x-BMG-B60,Intel(R) Arc Pro(R) B60,4,llama2-70b-99.9,Server,1106.26,Tokens/s,276.565,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,available,closed,1-node-4x-BMG-B60,Intel(R) Arc Pro(R) B60,4,llama3.1-8b,Offline,3347.43,Tokens/s,836.857,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,available,closed,1-node-4x-BMG-B60,Intel(R) Arc Pro(R) B60,4,llama3.1-8b,Server,3145.22,Tokens/s,786.305,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,available,closed,1-node-4x-BMG-B60,Intel(R) Arc Pro(R) B60,4,whisper,Offline,3995.63,Samples/s,998.908,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,available,closed,1-node-4x-BMG-Pro-B60-Dual,MS-Intel Arc Pro B60 Dual 48G Turbo,4,gpt-oss-120b,Offline,1601.91,Tokens/s,400.478,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,available,closed,1-node-4x-BMG-Pro-B60-Dual,MS-Intel Arc Pro B60 Dual 48G Turbo,4,gpt-oss-120b,Server,884.238,Tokens/s,221.06,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,available,closed,1-node-4x-BMG-Pro-B60-Dual,MS-Intel Arc Pro B60 Dual 48G Turbo,4,llama2-70b-99,Offline,3270.66,Tokens/s,817.665,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,available,closed,1-node-4x-BMG-Pro-B60-Dual,MS-Intel Arc Pro B60 Dual 48G Turbo,4,llama2-70b-99,Server,2199.5,Tokens/s,549.875,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,available,closed,1-node-4x-BMG-Pro-B60-Dual,MS-Intel Arc Pro B60 Dual 48G Turbo,4,llama2-70b-99.9,Offline,3270.66,Tokens/s,817.665,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,available,closed,1-node-4x-BMG-Pro-B60-Dual,MS-Intel Arc Pro B60 Dual 48G Turbo,4,llama2-70b-99.9,Server,2199.5,Tokens/s,549.875,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,available,closed,1-node-4x-BMG-Pro-B60-Dual,MS-Intel Arc Pro B60 Dual 48G Turbo,4,llama3.1-8b,Offline,6762.3,Tokens/s,1690.575,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,available,closed,1-node-4x-BMG-Pro-B60-Dual,MS-Intel Arc Pro B60 Dual 48G Turbo,4,llama3.1-8b,Server,6293.89,Tokens/s,1573.473,False,False,mlperf-inf-v6.0-summary
+v6.0,Krai,available,closed,h200_n1-kissv,NVIDIA H200-SXM-141GB,8,wan-2.2-t2v-a14b,Offline,0.0181337,Samples/s,0.002,False,False,mlperf-inf-v6.0-summary
+v6.0,Krai,available,closed,h200_n1-kissv,NVIDIA H200-SXM-141GB,8,wan-2.2-t2v-a14b,SingleStream,57.401991155,Latency (s),7.175,False,False,mlperf-inf-v6.0-summary
+v6.0,Lambda_SIT,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,llama3.1-8b,Interactive,128750.0,Tokens/s,16093.75,False,False,mlperf-inf-v6.0-summary
+v6.0,Lambda_SIT,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,llama3.1-8b,Offline,160403.0,Tokens/s,20050.375,False,False,mlperf-inf-v6.0-summary
+v6.0,Lambda_SIT,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,llama3.1-8b,Server,130008.0,Tokens/s,16251.0,False,False,mlperf-inf-v6.0-summary
+v6.0,Lambda_SIT,available,closed,GB300-NVL72_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,gpt-oss-120b,Offline,60220.4,Tokens/s,15055.1,False,False,mlperf-inf-v6.0-summary
+v6.0,Lambda_SIT,available,closed,GB300-NVL72_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,gpt-oss-120b,Server,53462.7,Tokens/s,13365.675,False,False,mlperf-inf-v6.0-summary
+v6.0,Lenovo,available,closed,1-node-2S-GNR_86C,,0,llama3.1-8b,Offline,775.982,Tokens/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Lenovo,available,closed,1-node-2S-GNR_86C,,0,llama3.1-8b,Server,281.779,Tokens/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Lenovo,available,closed,1-node-2S-GNR_86C,,0,rgat,Offline,13570.3,Samples/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Lenovo,available,closed,1-node-2S-GNR_86C,,0,whisper,Offline,1411.42,Samples/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Lenovo,available,closed,SR675iV3,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99,Offline,26889.6,Tokens/s,3361.2,False,False,mlperf-inf-v6.0-summary
+v6.0,Lenovo,available,closed,SR675iV3,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99,Server,27160.2,Tokens/s,3395.025,False,False,mlperf-inf-v6.0-summary
+v6.0,Lenovo,available,closed,SR675iV3,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99.9,Offline,26889.6,Tokens/s,3361.2,False,False,mlperf-inf-v6.0-summary
+v6.0,Lenovo,available,closed,SR675iV3,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99.9,Server,27160.2,Tokens/s,3395.025,False,False,mlperf-inf-v6.0-summary
+v6.0,Lenovo,available,closed,SR675iV3,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,whisper,Offline,18401.1,Samples/s,2300.137,False,False,mlperf-inf-v6.0-summary
+v6.0,Lenovo,available,closed,SR680aV4,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Offline,109141.0,Tokens/s,13642.625,False,False,mlperf-inf-v6.0-summary
+v6.0,Lenovo,available,closed,SR680aV4,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Server,100687.0,Tokens/s,12585.875,False,False,mlperf-inf-v6.0-summary
+v6.0,Lenovo,available,closed,SR680aV4,NVIDIA B300-SXM-270GB,8,whisper,Offline,47268.7,Samples/s,5908.587,False,False,mlperf-inf-v6.0-summary
+v6.0,Lenovo,available,closed,SE100,,0,resnet,MultiStream,9.918944,Latency (ms),,False,False,mlperf-inf-v6.0-summary
+v6.0,Lenovo,available,closed,SE100,,0,resnet,Offline,834.804,Samples/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Lenovo,available,closed,SE100,,0,resnet,SingleStream,1.203352,Latency (ms),,False,False,mlperf-inf-v6.0-summary
+v6.0,Lenovo,available,closed,SE455I_V3_TRT,NVIDIA L4-PCIe-24GB,2,3d-unet-99,Offline,2.18794,Samples/s,1.094,False,False,mlperf-inf-v6.0-summary
+v6.0,Lenovo,available,closed,SE455I_V3_TRT,NVIDIA L4-PCIe-24GB,2,3d-unet-99,SingleStream,1880.729881,Latency (ms),940.365,False,False,mlperf-inf-v6.0-summary
+v6.0,Lenovo,available,closed,SE455I_V3_TRT,NVIDIA L4-PCIe-24GB,2,3d-unet-99.9,Offline,2.18794,Samples/s,1.094,False,False,mlperf-inf-v6.0-summary
+v6.0,Lenovo,available,closed,SE455I_V3_TRT,NVIDIA L4-PCIe-24GB,2,3d-unet-99.9,SingleStream,1880.729881,Latency (ms),940.365,False,False,mlperf-inf-v6.0-summary
+v6.0,Lenovo,available,closed,SE455I_V3_TRT,NVIDIA L4-PCIe-24GB,2,bert-99,Offline,1521.11,Samples/s,760.555,False,False,mlperf-inf-v6.0-summary
+v6.0,Lenovo,available,closed,SE455I_V3_TRT,NVIDIA L4-PCIe-24GB,2,bert-99,SingleStream,2.166524,Latency (ms),1.083,False,False,mlperf-inf-v6.0-summary
+v6.0,Lenovo,available,closed,SE455I_V3_TRT,NVIDIA L4-PCIe-24GB,2,resnet,MultiStream,0.80682,Latency (ms),0.403,False,False,mlperf-inf-v6.0-summary
+v6.0,Lenovo,available,closed,SE455I_V3_TRT,NVIDIA L4-PCIe-24GB,2,resnet,Offline,25200.5,Samples/s,12600.25,False,False,mlperf-inf-v6.0-summary
+v6.0,Lenovo,available,closed,SE455I_V3_TRT,NVIDIA L4-PCIe-24GB,2,resnet,SingleStream,0.400845,Latency (ms),0.2,False,False,mlperf-inf-v6.0-summary
+v6.0,MangoBoost,available,closed,8xMI300X_2xEPYC_9534,AMD Instinct MI300X 192GB HBM3,8,llama2-70b-99,Offline,27598.7,Tokens/s,3449.838,False,False,mlperf-inf-v6.0-summary
+v6.0,MangoBoost,available,closed,8xMI300X_2xEPYC_9534,AMD Instinct MI300X 192GB HBM3,8,llama2-70b-99,Server,25463.1,Tokens/s,3182.887,False,False,mlperf-inf-v6.0-summary
+v6.0,MangoBoost,available,closed,8xMI300X_2xEPYC_9534,AMD Instinct MI300X 192GB HBM3,8,llama2-70b-99.9,Offline,27598.7,Tokens/s,3449.838,False,False,mlperf-inf-v6.0-summary
+v6.0,MangoBoost,available,closed,8xMI300X_2xEPYC_9534,AMD Instinct MI300X 192GB HBM3,8,llama2-70b-99.9,Server,25463.1,Tokens/s,3182.887,False,False,mlperf-inf-v6.0-summary
+v6.0,MangoBoost,available,closed,8xMI325X_2xEPYC_9655,AMD Instinct MI325X 256GB HBM3e,8,llama2-70b-99,Offline,33880.4,Tokens/s,4235.05,False,False,mlperf-inf-v6.0-summary
+v6.0,MangoBoost,available,closed,8xMI325X_2xEPYC_9655,AMD Instinct MI325X 256GB HBM3e,8,llama2-70b-99,Server,31888.9,Tokens/s,3986.113,False,False,mlperf-inf-v6.0-summary
+v6.0,MangoBoost,available,closed,8xMI325X_2xEPYC_9655,AMD Instinct MI325X 256GB HBM3e,8,llama2-70b-99.9,Offline,33880.4,Tokens/s,4235.05,False,False,mlperf-inf-v6.0-summary
+v6.0,MangoBoost,available,closed,8xMI325X_2xEPYC_9655,AMD Instinct MI325X 256GB HBM3e,8,llama2-70b-99.9,Server,31888.9,Tokens/s,3986.113,False,False,mlperf-inf-v6.0-summary
+v6.0,MiTAC,available,closed,8xMI350X_2xEPYC-9755,AMD Instinct MI350X 288GB HBM3e,8,llama2-70b-99,Interactive,54730.5,Tokens/s,6841.312,False,False,mlperf-inf-v6.0-summary
+v6.0,MiTAC,available,closed,8xMI350X_2xEPYC-9755,AMD Instinct MI350X 288GB HBM3e,8,llama2-70b-99,Offline,78988.6,Tokens/s,9873.575,False,False,mlperf-inf-v6.0-summary
+v6.0,MiTAC,available,closed,8xMI350X_2xEPYC-9755,AMD Instinct MI350X 288GB HBM3e,8,llama2-70b-99,Server,77377.9,Tokens/s,9672.237,False,False,mlperf-inf-v6.0-summary
+v6.0,MiTAC,available,closed,8xMI350X_2xEPYC-9755,AMD Instinct MI350X 288GB HBM3e,8,llama2-70b-99.9,Interactive,54730.5,Tokens/s,6841.312,False,False,mlperf-inf-v6.0-summary
+v6.0,MiTAC,available,closed,8xMI350X_2xEPYC-9755,AMD Instinct MI350X 288GB HBM3e,8,llama2-70b-99.9,Offline,78988.6,Tokens/s,9873.575,False,False,mlperf-inf-v6.0-summary
+v6.0,MiTAC,available,closed,8xMI350X_2xEPYC-9755,AMD Instinct MI350X 288GB HBM3e,8,llama2-70b-99.9,Server,77377.9,Tokens/s,9672.237,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,dlrm-v3,Offline,10547.4,Samples/s,1318.425,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,dlrm-v3,Server,10007.0,Queries/s,1250.875,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,wan-2.2-t2v-a14b,Offline,0.0464402,Samples/s,0.006,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,wan-2.2-t2v-a14b,SingleStream,25.458383354,Latency (s),3.182,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,whisper,Offline,47433.9,Samples/s,5929.238,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Offline,70325.7,Tokens/s,8790.712,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Server,42721.4,Tokens/s,5340.175,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Offline,103961.0,Tokens/s,12995.125,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Server,100328.0,Tokens/s,12541.0,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99,Offline,112954.0,Tokens/s,14119.25,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99,Server,107318.0,Tokens/s,13414.75,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Offline,112954.0,Tokens/s,14119.25,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Server,107318.0,Tokens/s,13414.75,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama3.1-405b,Offline,1951.6,Tokens/s,243.95,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama3.1-405b,Server,1460.25,Tokens/s,182.531,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama3.1-8b,Offline,165432.0,Tokens/s,20679.0,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama3.1-8b,Server,141565.0,Tokens/s,17695.625,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,wan-2.2-t2v-a14b,Offline,0.0585234,Samples/s,0.007,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,wan-2.2-t2v-a14b,SingleStream,23.778912625,Latency (s),2.972,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x4_TRT,NVIDIA GB200,4,qwen3-vl-235b-a22b,Offline,43.7662,Samples/s,10.942,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x4_TRT,NVIDIA GB200,4,qwen3-vl-235b-a22b,Server,38.0313,Queries/s,9.508,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x4_TRT,NVIDIA GB200,4,wan-2.2-t2v-a14b,Offline,0.0269817,Samples/s,0.007,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x4_TRT,NVIDIA GB200,4,wan-2.2-t2v-a14b,SingleStream,40.243719116,Latency (s),10.061,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,deepseek-r1,Interactive,240318.0,Tokens/s,3337.75,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,deepseek-r1,Offline,486141.0,Tokens/s,6751.958,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,deepseek-r1,Server,336106.0,Tokens/s,4668.139,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,dlrm-v3,Offline,104637.0,Samples/s,1453.292,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,dlrm-v3,Server,99996.8,Queries/s,1388.844,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,gpt-oss-120b,Interactive,624929.0,Tokens/s,8679.569,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,gpt-oss-120b,Offline,879542.0,Tokens/s,12215.861,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,gpt-oss-120b,Server,899218.0,Tokens/s,12489.139,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,llama2-70b-99,Interactive,754855.0,Tokens/s,10484.097,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,llama2-70b-99,Offline,888054.0,Tokens/s,12334.083,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,llama2-70b-99,Server,810104.0,Tokens/s,11251.444,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,llama2-70b-99.9,Interactive,754855.0,Tokens/s,10484.097,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,llama2-70b-99.9,Offline,888054.0,Tokens/s,12334.083,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,llama2-70b-99.9,Server,810104.0,Tokens/s,11251.444,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,llama3.1-405b,Interactive,14010.1,Tokens/s,194.585,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,llama3.1-405b,Offline,15461.5,Tokens/s,214.743,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,llama3.1-405b,Server,14133.9,Tokens/s,196.304,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x288_TRT,NVIDIA GB300,288,deepseek-r1,Offline,2494310.0,Tokens/s,8660.799,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x288_TRT,NVIDIA GB300,288,deepseek-r1,Server,1555110.0,Tokens/s,5399.688,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,qwen3-vl-235b-a22b,Offline,61.2443,Samples/s,15.311,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,qwen3-vl-235b-a22b,Server,41.6351,Queries/s,10.409,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,wan-2.2-t2v-a14b,Offline,0.036622,Samples/s,0.009,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,wan-2.2-t2v-a14b,SingleStream,30.910508163,Latency (s),7.728,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,deepseek-r1,Interactive,250634.0,Tokens/s,3481.028,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,deepseek-r1,Offline,647076.0,Tokens/s,8987.167,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,deepseek-r1,Server,400437.0,Tokens/s,5561.625,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,gpt-oss-120b,Interactive,677199.0,Tokens/s,9405.542,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,gpt-oss-120b,Offline,1042980.0,Tokens/s,14485.833,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,gpt-oss-120b,Server,1072250.0,Tokens/s,14892.361,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,llama2-70b-99,Interactive,814128.0,Tokens/s,11307.333,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,llama2-70b-99,Offline,1126850.0,Tokens/s,15650.694,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,llama2-70b-99,Server,868278.0,Tokens/s,12059.417,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,llama2-70b-99.9,Interactive,814128.0,Tokens/s,11307.333,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,llama2-70b-99.9,Offline,1126850.0,Tokens/s,15650.694,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,llama2-70b-99.9,Server,868278.0,Tokens/s,12059.417,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,llama3.1-405b,Interactive,18365.4,Tokens/s,255.075,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,llama3.1-405b,Offline,19511.7,Tokens/s,270.996,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,llama3.1-405b,Server,18627.6,Tokens/s,258.717,False,False,mlperf-inf-v6.0-summary
+v6.0,Nebius,available,closed,GB300-NVL72_GB300-288GB_aarch64x1_TRT,NVIDIA GB300,1,gpt-oss-120b,Offline,15371.7,Tokens/s,15371.7,False,False,mlperf-inf-v6.0-summary
+v6.0,Nebius,available,closed,GB300-NVL72_GB300-288GB_aarch64x1_TRT,NVIDIA GB300,1,gpt-oss-120b,Server,14973.1,Tokens/s,14973.1,False,False,mlperf-inf-v6.0-summary
+v6.0,Nebius,available,closed,GB300-NVL72_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,qwen3-vl-235b-a22b,Offline,60.6154,Samples/s,15.154,False,False,mlperf-inf-v6.0-summary
+v6.0,Nebius,available,closed,GB300-NVL72_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,qwen3-vl-235b-a22b,Server,43.1538,Queries/s,10.788,False,False,mlperf-inf-v6.0-summary
+v6.0,Nebius,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,deepseek-r1,Offline,673936.0,Tokens/s,9360.222,False,False,mlperf-inf-v6.0-summary
+v6.0,Nebius,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,deepseek-r1,Server,575580.0,Tokens/s,7994.167,False,False,mlperf-inf-v6.0-summary
+v6.0,Nebius,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,gpt-oss-120b,Offline,1046150.0,Tokens/s,14529.861,False,False,mlperf-inf-v6.0-summary
+v6.0,Nebius,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,gpt-oss-120b,Server,1096770.0,Tokens/s,15232.917,False,False,mlperf-inf-v6.0-summary
+v6.0,Nebius,available,closed,GB300-NVL72_GB300-288GB_aarch64x8_TRT,NVIDIA GB300,8,deepseek-r1,Offline,76346.6,Tokens/s,9543.325,False,False,mlperf-inf-v6.0-summary
+v6.0,Nebius,available,closed,GB300-NVL72_GB300-288GB_aarch64x8_TRT,NVIDIA GB300,8,deepseek-r1,Server,64510.0,Tokens/s,8063.75,False,False,mlperf-inf-v6.0-summary
+v6.0,Nebius,available,closed,nebius_b200_n1,NVIDIA B200-SXM-180GB,8,deepseek-r1,Offline,58581.6,Tokens/s,7322.7,False,False,mlperf-inf-v6.0-summary
+v6.0,Nebius,available,closed,nebius_b200_n1,NVIDIA B200-SXM-180GB,8,deepseek-r1,Server,51692.9,Tokens/s,6461.613,False,False,mlperf-inf-v6.0-summary
+v6.0,Nebius,available,closed,nebius_b200_n1,NVIDIA B200-SXM-180GB,8,gpt-oss-120b,Interactive,13155.3,Tokens/s,1644.412,False,False,mlperf-inf-v6.0-summary
+v6.0,Nebius,available,closed,nebius_b200_n1,NVIDIA B200-SXM-180GB,8,gpt-oss-120b,Offline,85921.2,Tokens/s,10740.15,False,False,mlperf-inf-v6.0-summary
+v6.0,Nebius,available,closed,nebius_b200_n1,NVIDIA B200-SXM-180GB,8,gpt-oss-120b,Server,87444.2,Tokens/s,10930.525,False,False,mlperf-inf-v6.0-summary
+v6.0,Nebius,available,closed,nebius_b300_n1,NVIDIA B300-SXM-270GB,8,deepseek-r1,Offline,69318.9,Tokens/s,8664.862,False,False,mlperf-inf-v6.0-summary
+v6.0,Nebius,available,closed,nebius_b300_n1,NVIDIA B300-SXM-270GB,8,deepseek-r1,Server,60413.4,Tokens/s,7551.675,False,False,mlperf-inf-v6.0-summary
+v6.0,Nebius,available,closed,nebius_b300_n1,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Offline,106885.0,Tokens/s,13360.625,False,False,mlperf-inf-v6.0-summary
+v6.0,Nebius,available,closed,nebius_b300_n1,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Server,100437.0,Tokens/s,12554.625,False,False,mlperf-inf-v6.0-summary
+v6.0,Nebius,available,closed,nebius_b300_n1,NVIDIA B300-SXM-270GB,8,qwen3-vl-235b-a22b,Offline,78.2775,Samples/s,9.785,False,False,mlperf-inf-v6.0-summary
+v6.0,Nebius,available,closed,nebius_b300_n1,NVIDIA B300-SXM-270GB,8,qwen3-vl-235b-a22b,Server,45.1513,Queries/s,5.644,False,False,mlperf-inf-v6.0-summary
+v6.0,Netweb_technologies,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,dlrm-v3,Offline,10737.2,Samples/s,1342.15,False,False,mlperf-inf-v6.0-summary
+v6.0,Netweb_technologies,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,dlrm-v3,Server,10007.0,Queries/s,1250.875,False,False,mlperf-inf-v6.0-summary
+v6.0,Netweb_technologies,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,whisper,Offline,45083.1,Samples/s,5635.387,False,False,mlperf-inf-v6.0-summary
+v6.0,ORACLE,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Offline,91706.3,Tokens/s,11463.288,False,False,mlperf-inf-v6.0-summary
+v6.0,ORACLE,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Server,78186.3,Tokens/s,9773.288,False,False,mlperf-inf-v6.0-summary
+v6.0,ORACLE,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99,Interactive,72116.7,Tokens/s,9014.587,False,False,mlperf-inf-v6.0-summary
+v6.0,ORACLE,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99,Offline,99874.3,Tokens/s,12484.288,False,False,mlperf-inf-v6.0-summary
+v6.0,ORACLE,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99,Server,98239.1,Tokens/s,12279.888,False,False,mlperf-inf-v6.0-summary
+v6.0,ORACLE,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Interactive,72116.7,Tokens/s,9014.587,False,False,mlperf-inf-v6.0-summary
+v6.0,ORACLE,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Offline,99874.3,Tokens/s,12484.288,False,False,mlperf-inf-v6.0-summary
+v6.0,ORACLE,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Server,98239.1,Tokens/s,12279.888,False,False,mlperf-inf-v6.0-summary
+v6.0,Quanta_Cloud_Technology,available,closed,1-node-2S-GNR_86C,,0,llama3.1-8b,Offline,777.671,Tokens/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Quanta_Cloud_Technology,available,closed,1-node-2S-GNR_86C,,0,llama3.1-8b,Server,284.359,Tokens/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Quanta_Cloud_Technology,available,closed,1-node-2S-GNR_86C,,0,rgat,Offline,13151.7,Samples/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Quanta_Cloud_Technology,available,closed,1-node-2S-GNR_86C,,0,whisper,Offline,1407.49,Samples/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Quanta_Cloud_Technology,available,closed,D75E-4U_RTX_PRO_6000_PCIE_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,whisper,Offline,17838.3,Samples/s,2229.787,False,False,mlperf-inf-v6.0-summary
+v6.0,Quanta_Cloud_Technology,available,closed,D75H-10U_B300-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Offline,69263.2,Tokens/s,8657.9,False,False,mlperf-inf-v6.0-summary
+v6.0,Quanta_Cloud_Technology,available,closed,D75H-10U_B300-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Server,35435.7,Tokens/s,4429.462,False,False,mlperf-inf-v6.0-summary
+v6.0,Quanta_Cloud_Technology,available,closed,D75H-10U_B300-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama3.1-405b,Offline,1953.77,Tokens/s,244.221,False,False,mlperf-inf-v6.0-summary
+v6.0,Quanta_Cloud_Technology,available,closed,D75H-10U_B300-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama3.1-405b,Server,1484.4,Tokens/s,185.55,False,False,mlperf-inf-v6.0-summary
+v6.0,RedHat,available,closed,2xL40S_RHEL9,NVIDIA L40S,2,whisper,Offline,3646.91,Samples/s,1823.455,False,False,mlperf-inf-v6.0-summary
+v6.0,RedHat,available,closed,8xB200-LLM-D-Openshift,NVIDIA B200-SXM-180GB,8,gpt-oss-120b,Offline,93070.7,Tokens/s,11633.837,False,False,mlperf-inf-v6.0-summary
+v6.0,RedHat,available,closed,8xB200-LLM-D-Openshift,NVIDIA B200-SXM-180GB,8,gpt-oss-120b,Server,71588.1,Tokens/s,8948.513,False,False,mlperf-inf-v6.0-summary
+v6.0,RedHat,available,closed,8xH200-LLM-D-Openshift,NVIDIA H200-SXM-141GB,8,gpt-oss-120b,Offline,28680.0,Tokens/s,3585.0,False,False,mlperf-inf-v6.0-summary
+v6.0,RedHat,available,closed,8xH200-LLM-D-Openshift,NVIDIA H200-SXM-141GB,8,gpt-oss-120b,Server,24103.2,Tokens/s,3012.9,False,False,mlperf-inf-v6.0-summary
+v6.0,RedHat,available,closed,8xH200_whisper,NVIDIA H200-SXM-141GB,8,whisper,Offline,36395.7,Samples/s,4549.462,False,False,mlperf-inf-v6.0-summary
+v6.0,RedHat,available,closed,8xb200_NV_vllm_qwen,NVIDIA B200-SXM-180GB,8,qwen3-vl-235b-a22b,Offline,79.0373,Samples/s,9.88,False,False,mlperf-inf-v6.0-summary
+v6.0,RedHat,available,closed,8xb200_NV_vllm_qwen,NVIDIA B200-SXM-180GB,8,qwen3-vl-235b-a22b,Server,67.8642,Queries/s,8.483,False,False,mlperf-inf-v6.0-summary
+v6.0,RedHat,available,closed,8xh200_NV_vllm_qwen,NVIDIA H200-SXM-141GB,8,qwen3-vl-235b-a22b,Offline,18.218,Samples/s,2.277,False,False,mlperf-inf-v6.0-summary
+v6.0,RedHat,available,closed,8xh200_NV_vllm_qwen,NVIDIA H200-SXM-141GB,8,qwen3-vl-235b-a22b,Server,11.0498,Queries/s,1.381,False,False,mlperf-inf-v6.0-summary
+v6.0,Supermicro,available,closed,1-node-2S-GNR_128C,,0,llama3.1-8b,Offline,1185.98,Tokens/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Supermicro,available,closed,1-node-2S-GNR_128C,,0,llama3.1-8b,Server,497.339,Tokens/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Supermicro,available,closed,1-node-2S-GNR_128C,,0,rgat,Offline,25192.7,Samples/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Supermicro,available,closed,1-node-2S-GNR_128C,,0,whisper,Offline,2204.09,Samples/s,,False,False,mlperf-inf-v6.0-summary
+v6.0,Supermicro,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99,Interactive,71295.5,Tokens/s,8911.938,False,False,mlperf-inf-v6.0-summary
+v6.0,Supermicro,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99,Offline,100754.0,Tokens/s,12594.25,False,False,mlperf-inf-v6.0-summary
+v6.0,Supermicro,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99,Server,97587.0,Tokens/s,12198.375,False,False,mlperf-inf-v6.0-summary
+v6.0,Supermicro,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Interactive,71295.5,Tokens/s,8911.938,False,False,mlperf-inf-v6.0-summary
+v6.0,Supermicro,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Offline,100754.0,Tokens/s,12594.25,False,False,mlperf-inf-v6.0-summary
+v6.0,Supermicro,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Server,97587.0,Tokens/s,12198.375,False,False,mlperf-inf-v6.0-summary
+v6.0,Supermicro,available,closed,AS-8126GS-NB3RT_B300-SXM-288GB_TRT,NVIDIA B300-SXM-270GB,8,whisper,Offline,50562.2,Samples/s,6320.275,False,False,mlperf-inf-v6.0-summary
+v6.0,Supermicro,available,closed,SYS-822GS-NBRT_B200-SXM-180GB_TRT,NVIDIA B200-SXM-180GB,8,llama2-70b-99,Offline,101595.0,Tokens/s,12699.375,False,False,mlperf-inf-v6.0-summary
+v6.0,Supermicro,available,closed,SYS-822GS-NBRT_B200-SXM-180GB_TRT,NVIDIA B200-SXM-180GB,8,llama2-70b-99,Server,99301.5,Tokens/s,12412.688,False,False,mlperf-inf-v6.0-summary
+v6.0,Supermicro,available,closed,SYS-822GS-NBRT_B200-SXM-180GB_TRT,NVIDIA B200-SXM-180GB,8,llama2-70b-99.9,Offline,101526.0,Tokens/s,12690.75,False,False,mlperf-inf-v6.0-summary
+v6.0,Supermicro,available,closed,SYS-822GS-NBRT_B200-SXM-180GB_TRT,NVIDIA B200-SXM-180GB,8,llama2-70b-99.9,Server,99304.8,Tokens/s,12413.1,False,False,mlperf-inf-v6.0-summary
+v6.0,Supermicro,available,closed,SYS-822GS-NBRT_B200-SXM-180GB_TRT,NVIDIA B200-SXM-180GB,8,whisper,Offline,42389.7,Samples/s,5298.712,False,False,mlperf-inf-v6.0-summary
+v6.0,Supermicro_RedHat,available,closed,8XMI350x_RHEL9,AMD Instinct MI350X 288GB HBM3e,8,llama2-70b-99,Offline,80478.1,Tokens/s,10059.763,False,False,mlperf-inf-v6.0-summary
+v6.0,Supermicro_RedHat,available,closed,8XMI350x_RHEL9,AMD Instinct MI350X 288GB HBM3e,8,llama2-70b-99,Server,76393.1,Tokens/s,9549.138,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,preview,closed,1-node-4x-BMG-B70,Intel(R) Arc Pro(R) B70,4,gpt-oss-120b,Offline,1536.9,Tokens/s,384.225,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,preview,closed,1-node-4x-BMG-B70,Intel(R) Arc Pro(R) B70,4,gpt-oss-120b,Server,951.674,Tokens/s,237.918,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,preview,closed,1-node-4x-BMG-B70,Intel(R) Arc Pro(R) B70,4,llama2-70b-99,Offline,2459.18,Tokens/s,614.795,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,preview,closed,1-node-4x-BMG-B70,Intel(R) Arc Pro(R) B70,4,llama2-70b-99,Server,1698.57,Tokens/s,424.642,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,preview,closed,1-node-4x-BMG-B70,Intel(R) Arc Pro(R) B70,4,llama2-70b-99.9,Offline,2459.18,Tokens/s,614.795,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,preview,closed,1-node-4x-BMG-B70,Intel(R) Arc Pro(R) B70,4,llama2-70b-99.9,Server,1698.57,Tokens/s,424.642,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,preview,closed,1-node-4x-BMG-B70,Intel(R) Arc Pro(R) B70,4,llama3.1-8b,Offline,4617.4,Tokens/s,1154.35,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,preview,closed,1-node-4x-BMG-B70,Intel(R) Arc Pro(R) B70,4,llama3.1-8b,Server,4170.13,Tokens/s,1042.533,False,False,mlperf-inf-v6.0-summary
+v6.0,Intel,preview,closed,1-node-4x-BMG-B70,Intel(R) Arc Pro(R) B70,4,whisper,Offline,5596.6,Samples/s,1399.15,False,False,mlperf-inf-v6.0-summary
+v6.0,AMD,available,open,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,llama3.1-405b,Interactive,793.994,Tokens/s,99.249,False,False,mlperf-inf-v6.0-summary
+v6.0,AMD,available,open,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,llama3.1-405b,Offline,2011.17,Tokens/s,251.396,False,False,mlperf-inf-v6.0-summary
+v6.0,AMD,available,open,8xMI355X_2xEPYC_9597F,AMD Instinct MI355X 288GB HBM3E,8,wan-2.2-t2v-a14b,SingleStream,27.384519297,Latency (s),3.423,False,False,mlperf-inf-v6.0-summary
+v6.0,CoreWeave,available,open,GB300-NVL72_GB300-288GB_aarch64x64_TRT,NVIDIA GB300,64,deepseek-r1,Offline,627653.0,Tokens/s,9807.078,False,False,mlperf-inf-v6.0-summary
+v6.0,Inventec,available,open,P9000AG7_B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,llama2-70b-99,Offline,100291.0,Tokens/s,12536.375,False,False,mlperf-inf-v6.0-summary
+v6.0,Inventec,available,open,P9000AG7_B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,llama3.1-405b,Offline,1632.1,Tokens/s,204.012,False,False,mlperf-inf-v6.0-summary
+v6.0,Inventec,available,open,P9000AG7_B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,llama3.1-8b,Offline,142508.0,Tokens/s,17813.5,False,False,mlperf-inf-v6.0-summary
+v6.0,Krai,available,open,h200_n1-kissv,NVIDIA H200-SXM-141GB,8,wan-2.2-t2v-a14b,Offline,0.0241194,Samples/s,0.003,False,False,mlperf-inf-v6.0-summary
+v6.0,Krai,available,open,h200_n1-kissv,NVIDIA H200-SXM-141GB,8,wan-2.2-t2v-a14b,SingleStream,43.936000879,Latency (s),5.492,False,False,mlperf-inf-v6.0-summary
+v6.0,Krai,available,open,h200_n1-vllm,NVIDIA H200-SXM-141GB,8,llama2-70b-99.9,Offline,25939.8,Tokens/s,3242.475,False,False,mlperf-inf-v6.0-summary
+v6.0,Krai,available,open,h200_n1-vllm,NVIDIA H200-SXM-141GB,8,llama2-70b-99.9,Server,24821.6,Tokens/s,3102.7,False,False,mlperf-inf-v6.0-summary
+v6.0,Lambda_SIT,available,open,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,gpt-oss-120b,Server,16167.4,Tokens/s,2020.925,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,open,Jetson-Thor,NVIDIA Jetson AGX Thor 128G,1,llama3.1-8b-edge,Offline,350.605,Tokens/s,350.605,False,False,mlperf-inf-v6.0-summary
+v6.0,NVIDIA,available,open,Jetson-Thor,NVIDIA Jetson AGX Thor 128G,1,llama3.1-8b-edge,SingleStream,1357.552837,Latency (ms),1357.553,False,False,mlperf-inf-v6.0-summary
+v6.0,Supermicro_RedHat,available,open,8xMI350X_2xEPYC-9575F,AMD Instinct MI350X,8,gpt-oss-120b,Offline,64293.3,Tokens/s,8036.663,False,False,mlperf-inf-v6.0-summary
+v6.0,Supermicro_RedHat,available,open,8xMI350X_2xEPYC-9575F,AMD Instinct MI350X,8,gpt-oss-120b,Server,58373.3,Tokens/s,7296.663,False,False,mlperf-inf-v6.0-summary
+v6.1,AMD,available,closed,8xMI350X_2xEPYC_9575F,AMD Instinct MI350X 288GB HBM3e,8,dlrm-v3,Offline,10891.1,Samples/s,1361.388,False,False,mlperf-inf-v6.1-summary
+v6.1,AMD,available,closed,8xMI350X_2xEPYC_9575F,AMD Instinct MI350X 288GB HBM3e,8,dlrm-v3,Server,9297.78,Queries/s,1162.223,False,False,mlperf-inf-v6.1-summary
+v6.1,AMD,available,closed,8xMI350X_2xEPYC_9655,AMD Instinct MI350X 288GB HBM3e,8,wan-2.2-t2v-a14b,Offline,0.0565013,Samples/s,0.007,False,False,mlperf-inf-v6.1-summary
+v6.1,AMD,available,closed,8xMI350X_2xEPYC_9655,AMD Instinct MI350X 288GB HBM3e,8,wan-2.2-t2v-a14b,SingleStream,20.603024726,Latency (s),2.575,False,False,mlperf-inf-v6.1-summary
+v6.1,AMD,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,dlrm-v3,Offline,13027.7,Samples/s,1628.463,False,False,mlperf-inf-v6.1-summary
+v6.1,AMD,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,dlrm-v3,Server,12198.8,Queries/s,1524.85,False,False,mlperf-inf-v6.1-summary
+v6.1,AMD,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Offline,121818.0,Tokens/s,15227.25,False,False,mlperf-inf-v6.1-summary
+v6.1,AMD,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Server,113241.0,Tokens/s,14155.125,False,False,mlperf-inf-v6.1-summary
+v6.1,AMD,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Interactive,73191.5,Tokens/s,9148.938,False,False,mlperf-inf-v6.1-summary
+v6.1,AMD,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Offline,106517.0,Tokens/s,13314.625,False,False,mlperf-inf-v6.1-summary
+v6.1,AMD,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Server,103275.0,Tokens/s,12909.375,False,False,mlperf-inf-v6.1-summary
+v6.1,AMD,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,wan-2.2-t2v-a14b,Offline,0.0731282,Samples/s,0.009,False,False,mlperf-inf-v6.1-summary
+v6.1,AMD,available,closed,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,8,wan-2.2-t2v-a14b,SingleStream,16.124484197,Latency (s),2.016,False,False,mlperf-inf-v6.1-summary
+v6.1,AMD,available,closed,9x8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,72,gpt-oss-120b,Offline,1039900.0,Tokens/s,14443.056,False,True,mlperf-inf-v6.1-summary
+v6.1,AMD,available,closed,9x8xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,72,gpt-oss-120b,Server,964468.0,Tokens/s,13395.389,False,True,mlperf-inf-v6.1-summary
+v6.1,ASUSTeK,available,closed,XA_NB3I-E12_B300x8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Offline,69846.9,Tokens/s,8730.862,False,False,mlperf-inf-v6.1-summary
+v6.1,ASUSTeK,available,closed,XA_NB3I-E12_B300x8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Server,54568.6,Tokens/s,6821.075,False,False,mlperf-inf-v6.1-summary
+v6.1,ASUSTeK,available,closed,XA_NB3I-E12_B300x8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Offline,109368.0,Tokens/s,13671.0,False,False,mlperf-inf-v6.1-summary
+v6.1,ASUSTeK,available,closed,XA_NB3I-E12_B300x8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Server,109949.0,Tokens/s,13743.625,False,False,mlperf-inf-v6.1-summary
+v6.1,ASUSTeK,available,closed,XA_NB3I-E12_B300x8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Offline,113007.0,Tokens/s,14125.875,False,False,mlperf-inf-v6.1-summary
+v6.1,ASUSTeK,available,closed,XA_NB3I-E12_B300x8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Server,113455.0,Tokens/s,14181.875,False,False,mlperf-inf-v6.1-summary
+v6.1,Atlas_Inference,available,closed,DGX_Spark_GB10,NVIDIA GB10,1,qwen3.6-27b,SingleStream,3807.66351136147,Latency (ms),3807.664,False,False,mlperf-inf-v6.1-summary
+v6.1,Atlas_Inference,available,closed,Strix_Halo,AMD Radeon 8060S Graphics,1,qwen3.6-27b,SingleStream,7058.989199685204,Latency (ms),7058.989,False,False,mlperf-inf-v6.1-summary
+v6.1,Azure,available,closed,Azure-GB200-NVL72_186GBx288,NVIDIA GB200,288,deepseek-r1,Offline,2091190.0,Tokens/s,7261.076,False,False,mlperf-inf-v6.1-summary
+v6.1,Azure,available,closed,Azure-GB200-NVL72_186GBx288,NVIDIA GB200,288,deepseek-r1,Server,1598510.0,Tokens/s,5550.382,False,False,mlperf-inf-v6.1-summary
+v6.1,Azure,available,closed,Azure-GB200-NVL72_186GBx72,NVIDIA GB200,72,deepseek-r1,Offline,542075.0,Tokens/s,7528.819,False,False,mlperf-inf-v6.1-summary
+v6.1,Azure,available,closed,Azure-GB200-NVL72_186GBx72,NVIDIA GB200,72,deepseek-r1,Server,426796.0,Tokens/s,5927.722,False,False,mlperf-inf-v6.1-summary
+v6.1,Azure,available,closed,Azure-GB300-NVL72_288GBx72,NVIDIA GB300,72,deepseek-r1,Interactive,260098.0,Tokens/s,3612.472,False,False,mlperf-inf-v6.1-summary
+v6.1,Azure,available,closed,Azure-GB300-NVL72_288GBx72,NVIDIA GB300,72,deepseek-r1,Offline,661143.0,Tokens/s,9182.542,False,False,mlperf-inf-v6.1-summary
+v6.1,Azure,available,closed,Azure-GB300-NVL72_288GBx72,NVIDIA GB300,72,deepseek-r1,Server,589391.0,Tokens/s,8185.986,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,C240M8_RTXPro4500_32GBx5_TRT,NVIDIA RTX PRO 4500 Blackwell,5,llama3.1-8b,Interactive,8494.68,Tokens/s,1698.936,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,C240M8_RTXPro4500_32GBx5_TRT,NVIDIA RTX PRO 4500 Blackwell,5,llama3.1-8b,Offline,12017.7,Tokens/s,2403.54,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,C240M8_RTXPro4500_32GBx5_TRT,NVIDIA RTX PRO 4500 Blackwell,5,llama3.1-8b,Server,11426.1,Tokens/s,2285.22,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,C240M8_RTXPro4500_32GBx5_TRT,NVIDIA RTX PRO 4500 Blackwell,5,whisper,Offline,4808.98,Samples/s,961.796,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,C845A_M8_RTXPro4500_32GBx8_TRT,NVIDIA RTX PRO 4500 Blackwell,8,llama3.1-8b,Interactive,14316.2,Tokens/s,1789.525,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,C845A_M8_RTXPro4500_32GBx8_TRT,NVIDIA RTX PRO 4500 Blackwell,8,llama3.1-8b,Offline,18800.9,Tokens/s,2350.113,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,C845A_M8_RTXPro4500_32GBx8_TRT,NVIDIA RTX PRO 4500 Blackwell,8,llama3.1-8b,Server,18186.2,Tokens/s,2273.275,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,C845A_M8_RTXPro4500_32GBx8_TRT,NVIDIA RTX PRO 4500 Blackwell,8,whisper,Offline,7777.66,Samples/s,972.207,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,C845A_M8_RTXPro6000_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,gpt-oss-120b,Offline,15508.4,Tokens/s,1938.55,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,C845A_M8_RTXPro6000_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,gpt-oss-120b,Server,14817.4,Tokens/s,1852.175,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,C845A_M8_RTXPro6000_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99.9,Offline,29904.0,Tokens/s,3738.0,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,C845A_M8_RTXPro6000_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99.9,Server,29316.4,Tokens/s,3664.55,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,C845A_M8_RTXPro6000_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama3.1-8b,Interactive,46164.4,Tokens/s,5770.55,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,C845A_M8_RTXPro6000_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama3.1-8b,Offline,50453.7,Tokens/s,6306.712,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,C845A_M8_RTXPro6000_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama3.1-8b,Server,49174.7,Tokens/s,6146.837,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,C845A_M8_RTXPro6000_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,whisper,Offline,18991.8,Samples/s,2373.975,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,C880A_M8_B300_270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Offline,70325.4,Tokens/s,8790.675,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,C880A_M8_B300_270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Server,66171.6,Tokens/s,8271.45,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,C880A_M8_B300_270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama3.1-8b,Interactive,129168.0,Tokens/s,16146.0,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,C880A_M8_B300_270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama3.1-8b,Offline,171114.0,Tokens/s,21389.25,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,C880A_M8_B300_270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama3.1-8b,Server,173950.0,Tokens/s,21743.75,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,C880A_M8_B300_270GBx8_TRT,NVIDIA B300-SXM-270GB,8,wan-2.2-t2v-a14b,Offline,0.06127496829802798,Samples/s,0.008,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,C880A_M8_B300_270GBx8_TRT,NVIDIA B300-SXM-270GB,8,wan-2.2-t2v-a14b,SingleStream,20.004214518034722,Latency (s),2.501,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,C880A_M8_B300_270GBx8_TRT,NVIDIA B300-SXM-270GB,8,whisper,Offline,52221.8,Samples/s,6527.725,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,Cisco_UCS_B300x16_G200_4x2_RO,NVIDIA B300-SXM-270GB,16,deepseek-r1,Offline,137067.0,Tokens/s,8566.688,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,Cisco_UCS_B300x16_G200_4x2_RO,NVIDIA B300-SXM-270GB,16,deepseek-r1,Server,88915.5,Tokens/s,5557.219,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,Cisco_UCS_B300x16_G200_4x2_RO,NVIDIA B300-SXM-270GB,16,gpt-oss-120b,Offline,220527.0,Tokens/s,13782.938,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,Cisco_UCS_B300x16_G200_4x2_RO,NVIDIA B300-SXM-270GB,16,gpt-oss-120b,Server,214774.0,Tokens/s,13423.375,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,Cisco_UCS_B300x16_G200_4x2_RO,NVIDIA B300-SXM-270GB,16,llama2-70b-99.9,Offline,227570.0,Tokens/s,14223.125,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,Cisco_UCS_B300x16_G200_4x2_RO,NVIDIA B300-SXM-270GB,16,llama2-70b-99.9,Server,179597.0,Tokens/s,11224.812,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,Cisco_UCS_H200x8_MI350Xx8_G200_2x2_TOR,NVIDIA H200-SXM-141GB + AMD Instinct MI350X 288GB HBM3e,16,gpt-oss-120b,Offline,94249.3,Tokens/s,5890.581,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,Cisco_UCS_H200x8_MI350Xx8_G200_2x2_TOR,NVIDIA H200-SXM-141GB + AMD Instinct MI350X 288GB HBM3e,16,gpt-oss-120b,Server,73357.6,Tokens/s,4584.85,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,Cisco_UCS_H200x8_MI350Xx8_G200_2x2_TOR,NVIDIA H200-SXM-141GB + AMD Instinct MI350X 288GB HBM3e,16,llama2-70b-99.9,Interactive,70354.5,Tokens/s,4397.156,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,Cisco_UCS_H200x8_MI350Xx8_G200_2x2_TOR,NVIDIA H200-SXM-141GB + AMD Instinct MI350X 288GB HBM3e,16,llama2-70b-99.9,Offline,99683.8,Tokens/s,6230.238,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,Cisco_UCS_H200x8_MI350Xx8_G200_2x2_TOR,NVIDIA H200-SXM-141GB + AMD Instinct MI350X 288GB HBM3e,16,llama2-70b-99.9,Server,95104.6,Tokens/s,5944.038,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,Cisco_UCS_H200x8_MI350Xx8_G200_2x2_TOR,NVIDIA H200-SXM-141GB + AMD Instinct MI350X 288GB HBM3e,16,llama3.1-8b,Interactive,121557.0,Tokens/s,7597.312,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,Cisco_UCS_H200x8_MI350Xx8_G200_2x2_TOR,NVIDIA H200-SXM-141GB + AMD Instinct MI350X 288GB HBM3e,16,llama3.1-8b,Offline,163292.0,Tokens/s,10205.75,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,Cisco_UCS_H200x8_MI350Xx8_G200_2x2_TOR,NVIDIA H200-SXM-141GB + AMD Instinct MI350X 288GB HBM3e,16,llama3.1-8b,Server,161110.0,Tokens/s,10069.375,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,X210M8_X580P_RTXPro4500_32GBx4_TRT,NVIDIA RTX PRO 4500 Blackwell,4,llama3.1-8b,Interactive,6883.94,Tokens/s,1720.985,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,X210M8_X580P_RTXPro4500_32GBx4_TRT,NVIDIA RTX PRO 4500 Blackwell,4,llama3.1-8b,Offline,9518.66,Tokens/s,2379.665,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,X210M8_X580P_RTXPro4500_32GBx4_TRT,NVIDIA RTX PRO 4500 Blackwell,4,llama3.1-8b,Server,9277.73,Tokens/s,2319.432,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,X210M8_X580P_RTXPro4500_32GBx4_TRT,NVIDIA RTX PRO 4500 Blackwell,4,whisper,Offline,3877.67,Samples/s,969.418,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,X210M8_X580P_RTXPro6000_96GBx4_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,gpt-oss-120b,Offline,7801.36,Tokens/s,1950.34,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,X210M8_X580P_RTXPro6000_96GBx4_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,gpt-oss-120b,Server,6950.76,Tokens/s,1737.69,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,X210M8_X580P_RTXPro6000_96GBx4_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,llama2-70b-99.9,Offline,14860.7,Tokens/s,3715.175,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,X210M8_X580P_RTXPro6000_96GBx4_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,llama2-70b-99.9,Server,14333.3,Tokens/s,3583.325,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,X215M8_X580P_RTXPro6000_96GBx4_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,llama3.1-8b,Interactive,22447.0,Tokens/s,5611.75,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,X215M8_X580P_RTXPro6000_96GBx4_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,llama3.1-8b,Offline,24913.5,Tokens/s,6228.375,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,X215M8_X580P_RTXPro6000_96GBx4_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,llama3.1-8b,Server,24498.6,Tokens/s,6124.65,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,X215M8_X580P_RTXPro6000_96GBx4_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,whisper,Offline,9236.94,Samples/s,2309.235,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,X410M8_1_node_4S_GNR_86C,N/A,0,llama3_1-8b,Offline,2068.63,Tokens/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,X410M8_1_node_4S_GNR_86C,N/A,0,llama3_1-8b,Server,1030.45,Tokens/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Cisco,available,closed,X410M8_1_node_4S_GNR_86C,N/A,0,whisper,Offline,2970.57,Samples/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,CoreWeave,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,deepseek-r1,Offline,58913.2,Tokens/s,7364.15,False,False,mlperf-inf-v6.1-summary
+v6.1,CoreWeave,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,deepseek-r1,Server,56121.3,Tokens/s,7015.163,False,False,mlperf-inf-v6.1-summary
+v6.1,CoreWeave,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,gpt-oss-120b,Offline,91487.4,Tokens/s,11435.925,False,False,mlperf-inf-v6.1-summary
+v6.1,CoreWeave,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,gpt-oss-120b,Server,90204.7,Tokens/s,11275.587,False,False,mlperf-inf-v6.1-summary
+v6.1,CoreWeave,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,llama2-70b-99.9,Offline,102703.0,Tokens/s,12837.875,False,False,mlperf-inf-v6.1-summary
+v6.1,CoreWeave,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,llama2-70b-99.9,Server,102398.0,Tokens/s,12799.75,False,False,mlperf-inf-v6.1-summary
+v6.1,CoreWeave,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Offline,112840.0,Tokens/s,14105.0,False,False,mlperf-inf-v6.1-summary
+v6.1,CoreWeave,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Server,111247.0,Tokens/s,13905.875,False,False,mlperf-inf-v6.1-summary
+v6.1,CoreWeave,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Offline,115530.0,Tokens/s,14441.25,False,False,mlperf-inf-v6.1-summary
+v6.1,CoreWeave,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Server,114576.0,Tokens/s,14322.0,False,False,mlperf-inf-v6.1-summary
+v6.1,CoreWeave,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,deepseek-r1,Offline,529991.0,Tokens/s,7360.986,False,False,mlperf-inf-v6.1-summary
+v6.1,CoreWeave,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,deepseek-r1,Server,419778.0,Tokens/s,5830.25,False,False,mlperf-inf-v6.1-summary
+v6.1,CoreWeave,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,gpt-oss-120b,Offline,911566.0,Tokens/s,12660.639,False,False,mlperf-inf-v6.1-summary
+v6.1,CoreWeave,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,gpt-oss-120b,Server,901058.0,Tokens/s,12514.694,False,False,mlperf-inf-v6.1-summary
+v6.1,CoreWeave,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,llama2-70b-99.9,Offline,894002.0,Tokens/s,12416.694,False,False,mlperf-inf-v6.1-summary
+v6.1,CoreWeave,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,llama2-70b-99.9,Server,910621.0,Tokens/s,12647.514,False,False,mlperf-inf-v6.1-summary
+v6.1,CoreWeave,available,closed,GB300-NVL72_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,qwen3-vl-235b-a22b,Offline,72.59800294104302,Samples/s,18.15,False,False,mlperf-inf-v6.1-summary
+v6.1,CoreWeave,available,closed,GB300-NVL72_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,qwen3-vl-235b-a22b,Server,64.13202030676248,Queries/s,16.033,False,False,mlperf-inf-v6.1-summary
+v6.1,CoreWeave,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,gpt-oss-120b,Offline,1197710.0,Tokens/s,16634.861,False,False,mlperf-inf-v6.1-summary
+v6.1,CoreWeave,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,gpt-oss-120b,Server,1160490.0,Tokens/s,16117.917,False,False,mlperf-inf-v6.1-summary
+v6.1,CoreWeave,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,llama2-70b-99.9,Offline,1136100.0,Tokens/s,15779.167,False,False,mlperf-inf-v6.1-summary
+v6.1,CoreWeave,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,llama2-70b-99.9,Server,944902.0,Tokens/s,13123.639,False,False,mlperf-inf-v6.1-summary
+v6.1,CoreWeave,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,qwen3-vl-235b-a22b,Offline,1135.2500157943905,Samples/s,15.767,False,False,mlperf-inf-v6.1-summary
+v6.1,CoreWeave,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,qwen3-vl-235b-a22b,Server,1195.5907586337776,Queries/s,16.605,False,False,mlperf-inf-v6.1-summary
+v6.1,Crusoe,available,closed,512xMI355X_Crusoe_DS,AMD Instinct MI355X 288GB HBM3e,512,deepseek-r1,Offline,2901950.0,Tokens/s,5667.871,False,False,mlperf-inf-v6.1-summary
+v6.1,Crusoe,available,closed,512xMI355X_Crusoe_DS,AMD Instinct MI355X 288GB HBM3e,512,deepseek-r1,Server,2405310.0,Tokens/s,4697.871,False,False,mlperf-inf-v6.1-summary
+v6.1,Crusoe,available,closed,512xMI355X_Crusoe_GPT,AMD Instinct MI355X 288GB HBM3e,512,gpt-oss-120b,Offline,5749440.0,Tokens/s,11229.375,False,False,mlperf-inf-v6.1-summary
+v6.1,Crusoe,available,closed,512xMI355X_Crusoe_GPT,AMD Instinct MI355X 288GB HBM3e,512,gpt-oss-120b,Server,5392930.0,Tokens/s,10533.066,False,False,mlperf-inf-v6.1-summary
+v6.1,Crusoe,available,closed,GB200-NVL72_GB200-186GB_aarch64x16_Dynamo,NVIDIA GB200,16,qwen3-vl-235b-a22b,Interactive,39.85079133425917,Queries/s,2.491,False,False,mlperf-inf-v6.1-summary
+v6.1,Crusoe,available,closed,GB200-NVL72_GB200-186GB_aarch64x16_Dynamo,NVIDIA GB200,16,qwen3-vl-235b-a22b,Offline,230.088792881784,Samples/s,14.381,False,False,mlperf-inf-v6.1-summary
+v6.1,Crusoe,available,closed,GB200-NVL72_GB200-186GB_aarch64x16_Dynamo,NVIDIA GB200,16,qwen3-vl-235b-a22b,Server,198.9444574056901,Queries/s,12.434,False,False,mlperf-inf-v6.1-summary
+v6.1,Crusoe,available,closed,GB200-NVL72_GB200-186GB_aarch64x4_Dynamo,NVIDIA GB200,4,qwen3-vl-235b-a22b,Interactive,3.9940567447504782,Queries/s,0.999,False,False,mlperf-inf-v6.1-summary
+v6.1,Crusoe,available,closed,GB200-NVL72_GB200-186GB_aarch64x4_Dynamo,NVIDIA GB200,4,qwen3-vl-235b-a22b,Offline,58.395875238853066,Samples/s,14.599,False,False,mlperf-inf-v6.1-summary
+v6.1,Crusoe,available,closed,GB200-NVL72_GB200-186GB_aarch64x4_Dynamo,NVIDIA GB200,4,qwen3-vl-235b-a22b,Server,49.6962883240102,Queries/s,12.424,False,False,mlperf-inf-v6.1-summary
+v6.1,Crusoe,available,closed,GB200-NVL72_GB200-186GB_aarch64x4_TRT,NVIDIA GB200,4,gpt-oss-120b,Offline,50912.9,Tokens/s,12728.225,False,False,mlperf-inf-v6.1-summary
+v6.1,Crusoe,available,closed,GB200-NVL72_GB200-186GB_aarch64x4_TRT,NVIDIA GB200,4,gpt-oss-120b,Server,50613.5,Tokens/s,12653.375,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,1-node-2S-GNR_128C,N/A,0,rgat,Offline,21835.4,Samples/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,1-node-2S-GNR_128C,N/A,0,whisper,Offline,2275.93,Samples/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,1-node-2S-GNR_86C,N/A,0,llama3_1-8b,Offline,1227.99,Tokens/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,1-node-2S-GNR_86C,N/A,0,llama3_1-8b,Server,516.012,Tokens/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,1-node-2S-GNR_86C,N/A,0,rgat,Offline,16042.8,Samples/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,1-node-2S-GNR_86C,N/A,0,whisper,Offline,1539.49,Samples/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,Dell_Pro_Max_GB10x1,NVIDIA GB10,1,yolo-95,multistream,105.162072,Latency (ms),105.162,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,Dell_Pro_Max_GB10x1,NVIDIA GB10,1,yolo-95,offline,78.7257,Samples/s,78.726,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,Dell_Pro_Max_GB10x1,NVIDIA GB10,1,yolo-95,singlestream,13.865536,Latency (ms),13.866,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,Dell_Pro_Max_GB10x1,NVIDIA GB10,1,yolo-99,multistream,105.162072,Latency (ms),105.162,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,Dell_Pro_Max_GB10x1,NVIDIA GB10,1,yolo-99,offline,78.7257,Samples/s,78.726,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,Dell_Pro_Max_GB10x1,NVIDIA GB10,1,yolo-99,singlestream,13.865536,Latency (ms),13.866,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,XE7740_RTXPro6000_PCIe_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99.9,Offline,29796.7,Tokens/s,3724.588,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,XE7740_RTXPro6000_PCIe_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99.9,Server,28973.3,Tokens/s,3621.662,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,XE7745_RTXPRO4500_32GBx8_TRT,NVIDIA RTX PRO 4500 Blackwell,8,llama2-70b-99.9,Offline,4374.06,Tokens/s,546.758,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,XE7745_RTXPRO4500_32GBx8_TRT,NVIDIA RTX PRO 4500 Blackwell,8,llama2-70b-99.9,Server,3012.33,Tokens/s,376.541,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,XE9712x18,NVIDIA GB300,72,wan-2.2-t2v-a14b,Offline,0.6455254875195523,Samples/s,0.009,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,XE9712x18,NVIDIA GB300,72,wan-2.2-t2v-a14b,SingleStream,10.585000540652779,Latency (s),0.147,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,XE9780-B300-SXM-270GBx8_TRT,Nvidia B300-SXM-270GB,8,gpt-oss-120b,Offline,109257.0,Tokens/s,13657.125,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,XE9780-B300-SXM-270GBx8_TRT,Nvidia B300-SXM-270GB,8,gpt-oss-120b,Server,103332.0,Tokens/s,12916.5,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,XE9780-B300-SXM-270GBx8_TRT,Nvidia B300-SXM-270GB,8,llama2-70b-99.9,Offline,104006.0,Tokens/s,13000.75,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,XE9780-B300-SXM-270GBx8_TRT,Nvidia B300-SXM-270GB,8,llama2-70b-99.9,Server,96180.6,Tokens/s,12022.575,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,XE9785L_8xMI355X,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Offline,117804.0,Tokens/s,14725.5,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,XE9785L_8xMI355X,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Server,110188.0,Tokens/s,13773.5,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,XE9785L_8xMI355X,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Interactive,73238.1,Tokens/s,9154.763,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,XE9785L_8xMI355X,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Offline,103792.0,Tokens/s,12974.0,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,XE9785L_8xMI355X,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Server,103932.0,Tokens/s,12991.5,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,XE9785L_8xMI355X,AMD Instinct MI355X 288GB HBM3e,8,llama3.1-8b,Interactive,130540.0,Tokens/s,16317.5,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,XE9785L_8xMI355X,AMD Instinct MI355X 288GB HBM3e,8,llama3.1-8b,Offline,158458.0,Tokens/s,19807.25,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,XE9785L_8xMI355X,AMD Instinct MI355X 288GB HBM3e,8,llama3.1-8b,Server,148563.0,Tokens/s,18570.375,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,XE9785L_x86_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Offline,113101.0,Tokens/s,14137.625,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell,available,closed,XE9785L_x86_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Server,106898.0,Tokens/s,13362.25,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell_AMD,available,closed,XE7745_8xMI350P_2xEPYC-9455,AMD Instinct MI350P,8,dlrm-v3,Offline,4837.63,Samples/s,604.704,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell_AMD,available,closed,XE7745_8xMI350P_2xEPYC-9455,AMD Instinct MI350P,8,dlrm-v3,Server,4503.53,Queries/s,562.941,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell_AMD,available,closed,XE7745_8xMI350P_2xEPYC-9455,AMD Instinct MI350P,8,gpt-oss-120b,Offline,48971.1,Tokens/s,6121.387,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell_AMD,available,closed,XE7745_8xMI350P_2xEPYC-9455,AMD Instinct MI350P,8,gpt-oss-120b,Server,40867.9,Tokens/s,5108.488,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell_AMD,available,closed,XE7745_8xMI350P_2xEPYC-9455,AMD Instinct MI350P,8,llama2-70b-99.9,Interactive,22860.5,Tokens/s,2857.562,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell_AMD,available,closed,XE7745_8xMI350P_2xEPYC-9455,AMD Instinct MI350P,8,llama2-70b-99.9,Offline,42286.2,Tokens/s,5285.775,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell_AMD,available,closed,XE7745_8xMI350P_2xEPYC-9455,AMD Instinct MI350P,8,llama2-70b-99.9,Server,41830.0,Tokens/s,5228.75,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell_AMD,available,closed,XE7745_8xMI350P_2xEPYC-9455,AMD Instinct MI350P,8,llama3.1-8b,Interactive,62723.7,Tokens/s,7840.462,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell_AMD,available,closed,XE7745_8xMI350P_2xEPYC-9455,AMD Instinct MI350P,8,llama3.1-8b,Offline,73643.0,Tokens/s,9205.375,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell_AMD,available,closed,XE7745_8xMI350P_2xEPYC-9455,AMD Instinct MI350P,8,llama3.1-8b,Server,72305.1,Tokens/s,9038.138,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell_AMD,available,closed,XE7745_8xMI350P_2xEPYC-9455,AMD Instinct MI350P,8,wan-2.2-t2v-a14b,Offline,0.0345875,Samples/s,0.004,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell_AMD,available,closed,XE7745_8xMI350P_2xEPYC-9455,AMD Instinct MI350P,8,wan-2.2-t2v-a14b,SingleStream,41.837923108000005,Latency (s),5.23,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell_MangoBoost,available,closed,2x8xMI355X_2x8xMI300X,AMD Instinct MI300X 192GB HBM3 (x2x8) and AMD Instinct MI355X 288GB HBM3e (x2x8),32,gpt-oss-120b,Offline,285454.0,Tokens/s,8920.438,False,True,mlperf-inf-v6.1-summary
+v6.1,Dell_MangoBoost,available,closed,2x8xMI355X_2x8xMI300X,AMD Instinct MI300X 192GB HBM3 (x2x8) and AMD Instinct MI355X 288GB HBM3e (x2x8),32,gpt-oss-120b,Server,253501.0,Tokens/s,7921.906,False,True,mlperf-inf-v6.1-summary
+v6.1,Dell_MangoBoost,available,closed,XE9785,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Interactive,28265.9,Tokens/s,3533.238,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell_MangoBoost,available,closed,XE9785,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Offline,115294.0,Tokens/s,14411.75,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell_MangoBoost,available,closed,XE9785,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Server,109065.0,Tokens/s,13633.125,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell_MangoBoost,available,closed,XE9785L,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Interactive,29585.5,Tokens/s,3698.188,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell_MangoBoost,available,closed,XE9785L,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Offline,116953.0,Tokens/s,14619.125,False,False,mlperf-inf-v6.1-summary
+v6.1,Dell_MangoBoost,available,closed,XE9785L,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Server,110153.0,Tokens/s,13769.125,False,False,mlperf-inf-v6.1-summary
+v6.1,Fujitsu,available,closed,PRIMERGY_CDI_RTX_PRO_6000_PCIE_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell,8,llama2-70b-99.9,Offline,26626.5,Tokens/s,3328.312,False,False,mlperf-inf-v6.1-summary
+v6.1,Fujitsu,available,closed,PRIMERGY_CDI_RTX_PRO_6000_PCIE_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell,8,llama2-70b-99.9,Server,27340.9,Tokens/s,3417.613,False,False,mlperf-inf-v6.1-summary
+v6.1,GigaComputing,available,closed,G894-AD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Offline,72445.1,Tokens/s,9055.638,False,False,mlperf-inf-v6.1-summary
+v6.1,GigaComputing,available,closed,G894-AD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Server,70495.7,Tokens/s,8811.962,False,False,mlperf-inf-v6.1-summary
+v6.1,GigaComputing,available,closed,G894-AD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Offline,111625.0,Tokens/s,13953.125,False,False,mlperf-inf-v6.1-summary
+v6.1,GigaComputing,available,closed,G894-AD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Server,111218.0,Tokens/s,13902.25,False,False,mlperf-inf-v6.1-summary
+v6.1,GigaComputing,available,closed,G894-AD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Offline,115034.0,Tokens/s,14379.25,False,False,mlperf-inf-v6.1-summary
+v6.1,GigaComputing,available,closed,G894-AD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Server,114832.0,Tokens/s,14354.0,False,False,mlperf-inf-v6.1-summary
+v6.1,GigaComputing,available,closed,G894-AD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,qwen3-vl-235b-a22b,Interactive,12.485432132404888,Queries/s,1.561,False,False,mlperf-inf-v6.1-summary
+v6.1,GigaComputing,available,closed,G894-AD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,qwen3-vl-235b-a22b,Offline,131.2852847183584,Samples/s,16.411,False,False,mlperf-inf-v6.1-summary
+v6.1,GigaComputing,available,closed,G894-AD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,qwen3-vl-235b-a22b,Server,111.7532977914224,Queries/s,13.969,False,False,mlperf-inf-v6.1-summary
+v6.1,GigaComputing,available,closed,G894-AD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,wan-2.2-t2v-a14b,Offline,0.06291526723554443,Samples/s,0.008,False,False,mlperf-inf-v6.1-summary
+v6.1,GigaComputing,available,closed,G894-AD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,wan-2.2-t2v-a14b,SingleStream,19.079404388444445,Latency (s),2.385,False,False,mlperf-inf-v6.1-summary
+v6.1,GigaComputing,available,closed,G894-ZD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Offline,72327.1,Tokens/s,9040.888,False,False,mlperf-inf-v6.1-summary
+v6.1,GigaComputing,available,closed,G894-ZD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Server,70771.7,Tokens/s,8846.462,False,False,mlperf-inf-v6.1-summary
+v6.1,GigaComputing,available,closed,G894-ZD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Offline,111541.0,Tokens/s,13942.625,False,False,mlperf-inf-v6.1-summary
+v6.1,GigaComputing,available,closed,G894-ZD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Server,110592.0,Tokens/s,13824.0,False,False,mlperf-inf-v6.1-summary
+v6.1,GigaComputing,available,closed,G894-ZD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Offline,114826.0,Tokens/s,14353.25,False,False,mlperf-inf-v6.1-summary
+v6.1,GigaComputing,available,closed,G894-ZD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Server,114578.0,Tokens/s,14322.25,False,False,mlperf-inf-v6.1-summary
+v6.1,GigaComputing,available,closed,G894-ZD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,qwen3-vl-235b-a22b,Interactive,12.881779740805642,Queries/s,1.61,False,False,mlperf-inf-v6.1-summary
+v6.1,GigaComputing,available,closed,G894-ZD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,qwen3-vl-235b-a22b,Offline,132.0547880616454,Samples/s,16.507,False,False,mlperf-inf-v6.1-summary
+v6.1,GigaComputing,available,closed,G894-ZD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,qwen3-vl-235b-a22b,Server,115.78393993840092,Queries/s,14.473,False,False,mlperf-inf-v6.1-summary
+v6.1,GigaComputing,available,closed,G894-ZD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,wan-2.2-t2v-a14b,Offline,0.0625123079679506,Samples/s,0.008,False,False,mlperf-inf-v6.1-summary
+v6.1,GigaComputing,available,closed,G894-ZD3-AAX7_B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,wan-2.2-t2v-a14b,SingleStream,18.051798671840277,Latency (s),2.256,False,False,mlperf-inf-v6.1-summary
+v6.1,Google,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,deepseek-r1,Interactive,232160.0,Tokens/s,3224.444,False,False,mlperf-inf-v6.1-summary
+v6.1,Google,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,deepseek-r1,Offline,510781.0,Tokens/s,7094.181,False,False,mlperf-inf-v6.1-summary
+v6.1,Google,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,deepseek-r1,Server,388590.0,Tokens/s,5397.083,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_GB200-NVL72_GB200-186GB_aarch64x8,NVIDIA GB200,8,gpt-oss-120b,Offline,101453.0,Tokens/s,12681.625,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_GB200-NVL72_GB200-186GB_aarch64x8,NVIDIA GB200,8,gpt-oss-120b,Server,100714.0,Tokens/s,12589.25,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_PROLIANT_DL145_RTX_PRO_4500_PCIE_32GBx1,NVIDIA RTX PRO 4500 Blackwell Server Edition,1,qwen3.6-27b,SingleStream,2757.954404037736,Latency (ms),2757.954,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_PROLIANT_DL345_GEN12_RTX_PRO_4500_PCIE_32GBx1,NVIDIA RTX PRO 4500 Blackwell Server Edition,1,yolo-95,multistream,676.268814,Latency (ms),676.269,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_PROLIANT_DL345_GEN12_RTX_PRO_4500_PCIE_32GBx1,NVIDIA RTX PRO 4500 Blackwell Server Edition,1,yolo-95,offline,146.207,Samples/s,146.207,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_PROLIANT_DL345_GEN12_RTX_PRO_4500_PCIE_32GBx1,NVIDIA RTX PRO 4500 Blackwell Server Edition,1,yolo-95,singlestream,76.664039,Latency (ms),76.664,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_PROLIANT_DL345_GEN12_RTX_PRO_4500_PCIE_32GBx4_AGENTIC,NVIDIA RTX PRO 4500 Blackwell Server Edition,4,qwen3.6-27b,SingleStream,2616.1590054885796,Latency (ms),654.04,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_PROLIANT_DL345_GEN12_RTX_PRO_4500_PCIE_32GBx4_TRT,NVIDIA RTX PRO 4500 Blackwell Server Edition,4,whisper,Offline,3685.7,Samples/s,921.425,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx8,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,gpt-oss-120b,Offline,15256.0,Tokens/s,1907.0,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx8,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,gpt-oss-120b,Server,14581.7,Tokens/s,1822.713,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx8,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99.9,Offline,29284.8,Tokens/s,3660.6,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx8,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99.9,Server,28643.3,Tokens/s,3580.412,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx8,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama3.1-8b,Interactive,39986.3,Tokens/s,4998.288,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx8,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama3.1-8b,Offline,50965.3,Tokens/s,6370.663,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx8,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama3.1-8b,Server,49523.3,Tokens/s,6190.413,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_PROLIANT_DL380A_RTX_PRO_6000_PCIE_96GBx8,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,whisper,Offline,19278.3,Samples/s,2409.787,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_PROLIANT_DL380_RTX_PRO_4500_PCIE_32GBx1_TRT,NVIDIA RTX PRO 4500 Blackwell Server Edition,1,yolo-95,multistream,116.101325,Latency (ms),116.101,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_PROLIANT_DL380_RTX_PRO_4500_PCIE_32GBx1_TRT,NVIDIA RTX PRO 4500 Blackwell Server Edition,1,yolo-95,offline,72.1855,Samples/s,72.186,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_PROLIANT_DL380_RTX_PRO_4500_PCIE_32GBx1_TRT,NVIDIA RTX PRO 4500 Blackwell Server Edition,1,yolo-95,singlestream,14.136709,Latency (ms),14.137,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_PROLIANT_DL380_RTX_PRO_4500_PCIE_32GBx5_TRT,NVIDIA RTX PRO 4500 Blackwell Server Edition,5,whisper,Offline,4719.46,Samples/s,943.892,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_XD685_MI355X_288GBx8_vLLM,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Offline,117355.0,Tokens/s,14669.375,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_XD685_MI355X_288GBx8_vLLM,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Server,108836.0,Tokens/s,13604.5,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_XD685_MI355X_288GBx8_vLLM,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Interactive,72977.2,Tokens/s,9122.15,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_XD685_MI355X_288GBx8_vLLM,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Offline,102991.0,Tokens/s,12873.875,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_XD685_MI355X_288GBx8_vLLM,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Server,101979.0,Tokens/s,12747.375,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_XD685_MI355X_288GBx8_vLLM,AMD Instinct MI355X 288GB HBM3e,8,llama3.1-8b,Interactive,130613.0,Tokens/s,16326.625,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_XD685_MI355X_288GBx8_vLLM,AMD Instinct MI355X 288GB HBM3e,8,llama3.1-8b,Offline,157694.0,Tokens/s,19711.75,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_XD685_MI355X_288GBx8_vLLM,AMD Instinct MI355X 288GB HBM3e,8,llama3.1-8b,Server,148118.0,Tokens/s,18514.75,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_XD685_MI355X_288GBx8_vLLM,AMD Instinct MI355X 288GB HBM3e,8,wan-2.2-t2v-a14b,Offline,0.0707035,Samples/s,0.009,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_XD685_MI355X_288GBx8_vLLM,AMD Instinct MI355X 288GB HBM3e,8,wan-2.2-t2v-a14b,SingleStream,16.397060151,Latency (s),2.05,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_XD690_B300_SXM_270GBx16_TRT,NVIDIA B300-SXM-270GB,16,deepseek-r1,Offline,136854.0,Tokens/s,8553.375,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_XD690_B300_SXM_270GBx16_TRT,NVIDIA B300-SXM-270GB,16,deepseek-r1,Server,80536.9,Tokens/s,5033.556,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_XD690_B300_SXM_270GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Offline,114569.0,Tokens/s,14321.125,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,closed,HPE_XD690_B300_SXM_270GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Server,113685.0,Tokens/s,14210.625,False,False,mlperf-inf-v6.1-summary
+v6.1,Intel,available,closed,1-node-2S-GNR_128C,N/A,0,llama3_1-8b,Offline,1916.74,Tokens/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Intel,available,closed,1-node-2S-GNR_128C,N/A,0,llama3_1-8b,Server,1139.51,Tokens/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Intel,available,closed,1-node-2S-GNR_128C,N/A,0,rgat,Offline,24573.7,Samples/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Intel,available,closed,1-node-2S-GNR_128C,N/A,0,whisper,Offline,2319.02,Samples/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Intel,available,closed,1-node-2S-Xeon_6787P,Intel(R) Arc(TM) Pro B70,4,e2e-rag-db,Offline,22.6141,Samples/s,5.654,False,False,mlperf-inf-v6.1-summary
+v6.1,Intel,available,closed,1-node-2S-Xeon_6787P,Intel(R) Arc(TM) Pro B70,4,e2e-rag-qna,Offline,0.464076,Tasks/s,0.116,False,False,mlperf-inf-v6.1-summary
+v6.1,Intel,available,closed,1-node-4x-BMG-B70,Intel(R) Arc(TM) Pro B70,4,gpt-oss-120b,Offline,1956.4,Tokens/s,489.1,False,False,mlperf-inf-v6.1-summary
+v6.1,Intel,available,closed,1-node-4x-BMG-B70,Intel(R) Arc(TM) Pro B70,4,gpt-oss-120b,Server,1296.87,Tokens/s,324.217,False,False,mlperf-inf-v6.1-summary
+v6.1,Intel,available,closed,1-node-4x-BMG-B70,Intel(R) Arc(TM) Pro B70,4,llama2-70b-99.9,Offline,2464.98,Tokens/s,616.245,False,False,mlperf-inf-v6.1-summary
+v6.1,Intel,available,closed,1-node-4x-BMG-B70,Intel(R) Arc(TM) Pro B70,4,llama2-70b-99.9,Server,1745.48,Tokens/s,436.37,False,False,mlperf-inf-v6.1-summary
+v6.1,Intel,available,closed,1-node-4x-BMG-B70,Intel(R) Arc(TM) Pro B70,4,llama3_1-8b,Offline,4613.28,Tokens/s,1153.32,False,False,mlperf-inf-v6.1-summary
+v6.1,Intel,available,closed,1-node-4x-BMG-B70,Intel(R) Arc(TM) Pro B70,4,llama3_1-8b,Server,4173.25,Tokens/s,1043.312,False,False,mlperf-inf-v6.1-summary
+v6.1,Intel,available,closed,1-node-4x-BMG-B70,Intel(R) Arc(TM) Pro B70,4,whisper,Offline,5539.77,Samples/s,1384.943,False,False,mlperf-inf-v6.1-summary
+v6.1,Inventec,available,closed,P5800G7-B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Offline,70269.6,Tokens/s,8783.7,False,False,mlperf-inf-v6.1-summary
+v6.1,Inventec,available,closed,P5800G7-B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Server,57432.0,Tokens/s,7179.0,False,False,mlperf-inf-v6.1-summary
+v6.1,Inventec,available,closed,P5800G7-B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Offline,106280.0,Tokens/s,13285.0,False,False,mlperf-inf-v6.1-summary
+v6.1,Inventec,available,closed,P5800G7-B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Server,100299.0,Tokens/s,12537.375,False,False,mlperf-inf-v6.1-summary
+v6.1,Inventec,available,closed,P5800G7-B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Offline,109933.0,Tokens/s,13741.625,False,False,mlperf-inf-v6.1-summary
+v6.1,Inventec,available,closed,P5800G7-B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Server,106617.0,Tokens/s,13327.125,False,False,mlperf-inf-v6.1-summary
+v6.1,Inventec,available,closed,P9000G7-B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Offline,69062.2,Tokens/s,8632.775,False,False,mlperf-inf-v6.1-summary
+v6.1,Inventec,available,closed,P9000G7-B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Server,57517.4,Tokens/s,7189.675,False,False,mlperf-inf-v6.1-summary
+v6.1,Inventec,available,closed,P9000G7-B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Offline,105617.0,Tokens/s,13202.125,False,False,mlperf-inf-v6.1-summary
+v6.1,Inventec,available,closed,P9000G7-B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Server,100300.0,Tokens/s,12537.5,False,False,mlperf-inf-v6.1-summary
+v6.1,Inventec,available,closed,P9000G7-B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Offline,109755.0,Tokens/s,13719.375,False,False,mlperf-inf-v6.1-summary
+v6.1,Inventec,available,closed,P9000G7-B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Server,106645.0,Tokens/s,13330.625,False,False,mlperf-inf-v6.1-summary
+v6.1,Lambda,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,qwen3-vl-235b-a22b,Offline,101.56072395081954,Samples/s,12.695,False,False,mlperf-inf-v6.1-summary
+v6.1,Lambda,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,qwen3-vl-235b-a22b,Server,69.41536196217709,Queries/s,8.677,False,False,mlperf-inf-v6.1-summary
+v6.1,Lambda,available,closed,GB300-NVL4_GB300-288GB_aarch64x4,NVIDIA GB300,4,gpt-oss-120b,Offline,65511.9,Tokens/s,16377.975,False,False,mlperf-inf-v6.1-summary
+v6.1,Lambda,available,closed,GB300-NVL4_GB300-288GB_aarch64x4,NVIDIA GB300,4,gpt-oss-120b,Server,58195.8,Tokens/s,14548.95,False,False,mlperf-inf-v6.1-summary
+v6.1,Lambda,available,closed,GB300-NVL4_GB300-288GB_aarch64x4,NVIDIA GB300,4,qwen3-vl-235b-a22b,Offline,71.1217334486934,Samples/s,17.78,False,False,mlperf-inf-v6.1-summary
+v6.1,Lambda,available,closed,GB300-NVL4_GB300-288GB_aarch64x4,NVIDIA GB300,4,qwen3-vl-235b-a22b,Server,64.62448277938189,Queries/s,16.156,False,False,mlperf-inf-v6.1-summary
+v6.1,MangoBoost,available,closed,16xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,16,gpt-oss-120b,Interactive,59297.4,Tokens/s,3706.088,False,False,mlperf-inf-v6.1-summary
+v6.1,MangoBoost,available,closed,16xMI355X_2xEPYC_9575F,AMD Instinct MI355X 288GB HBM3e,16,gpt-oss-120b,Offline,228488.0,Tokens/s,14280.5,False,False,mlperf-inf-v6.1-summary
+v6.1,MangoBoost,available,closed,8xMI300X_2xEPYC_9534,AMD Instinct MI300X 192GB HBM3,8,gpt-oss-120b,Offline,30198.4,Tokens/s,3774.8,False,False,mlperf-inf-v6.1-summary
+v6.1,MangoBoost,available,closed,8xMI300X_2xEPYC_9534,AMD Instinct MI300X 192GB HBM3,8,gpt-oss-120b,Server,24863.0,Tokens/s,3107.875,False,False,mlperf-inf-v6.1-summary
+v6.1,MiTAC,available,closed,8xMI350X_2xEPYC-9755,AMD Instinct MI350X 288GB HBM3e,8,gpt-oss-120b,Offline,97019.7,Tokens/s,12127.462,False,False,mlperf-inf-v6.1-summary
+v6.1,MiTAC,available,closed,8xMI350X_2xEPYC-9755,AMD Instinct MI350X 288GB HBM3e,8,gpt-oss-120b,Server,87549.5,Tokens/s,10943.688,False,False,mlperf-inf-v6.1-summary
+v6.1,MiTAC,available,closed,8xMI350X_2xEPYC-9755,AMD Instinct MI350X 288GB HBM3e,8,llama2-70b-99.9,Interactive,56673.0,Tokens/s,7084.125,False,False,mlperf-inf-v6.1-summary
+v6.1,MiTAC,available,closed,8xMI350X_2xEPYC-9755,AMD Instinct MI350X 288GB HBM3e,8,llama2-70b-99.9,Offline,84016.4,Tokens/s,10502.05,False,False,mlperf-inf-v6.1-summary
+v6.1,MiTAC,available,closed,8xMI350X_2xEPYC-9755,AMD Instinct MI350X 288GB HBM3e,8,llama2-70b-99.9,Server,85004.8,Tokens/s,10625.6,False,False,mlperf-inf-v6.1-summary
+v6.1,MiTAC,available,closed,8xMI350X_2xEPYC-9755,AMD Instinct MI350X 288GB HBM3e,8,llama3.1-8b,Interactive,104368.0,Tokens/s,13046.0,False,False,mlperf-inf-v6.1-summary
+v6.1,MiTAC,available,closed,8xMI350X_2xEPYC-9755,AMD Instinct MI350X 288GB HBM3e,8,llama3.1-8b,Offline,129943.0,Tokens/s,16242.875,False,False,mlperf-inf-v6.1-summary
+v6.1,MiTAC,available,closed,8xMI350X_2xEPYC-9755,AMD Instinct MI350X 288GB HBM3e,8,llama3.1-8b,Server,121706.0,Tokens/s,15213.25,False,False,mlperf-inf-v6.1-summary
+v6.1,MiTAC,available,closed,8xMI355X_2xEPYC-9755,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Offline,118042.0,Tokens/s,14755.25,False,False,mlperf-inf-v6.1-summary
+v6.1,MiTAC,available,closed,8xMI355X_2xEPYC-9755,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Server,108861.0,Tokens/s,13607.625,False,False,mlperf-inf-v6.1-summary
+v6.1,MiTAC,available,closed,8xMI355X_2xEPYC-9755,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Interactive,74385.6,Tokens/s,9298.2,False,False,mlperf-inf-v6.1-summary
+v6.1,MiTAC,available,closed,8xMI355X_2xEPYC-9755,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Offline,104904.0,Tokens/s,13113.0,False,False,mlperf-inf-v6.1-summary
+v6.1,MiTAC,available,closed,8xMI355X_2xEPYC-9755,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Server,104541.0,Tokens/s,13067.625,False,False,mlperf-inf-v6.1-summary
+v6.1,MiTAC,available,closed,8xMI355X_2xEPYC-9755,AMD Instinct MI355X 288GB HBM3e,8,llama3.1-8b,Interactive,136999.0,Tokens/s,17124.875,False,False,mlperf-inf-v6.1-summary
+v6.1,MiTAC,available,closed,8xMI355X_2xEPYC-9755,AMD Instinct MI355X 288GB HBM3e,8,llama3.1-8b,Offline,159278.0,Tokens/s,19909.75,False,False,mlperf-inf-v6.1-summary
+v6.1,MiTAC,available,closed,8xMI355X_2xEPYC-9755,AMD Instinct MI355X 288GB HBM3e,8,llama3.1-8b,Server,151116.0,Tokens/s,18889.5,False,False,mlperf-inf-v6.1-summary
+v6.1,MiTAC,available,closed,MiTAC_G4520G6_RTX_PRO_6000_PCIE_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99.9,Offline,30034.2,Tokens/s,3754.275,False,False,mlperf-inf-v6.1-summary
+v6.1,MiTAC,available,closed,MiTAC_G4520G6_RTX_PRO_6000_PCIE_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,llama2-70b-99.9,Server,29203.3,Tokens/s,3650.412,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Offline,70132.3,Tokens/s,8766.538,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Server,59867.8,Tokens/s,7483.475,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Offline,106637.0,Tokens/s,13329.625,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Server,100630.0,Tokens/s,12578.75,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Offline,109277.0,Tokens/s,13659.625,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Server,106949.0,Tokens/s,13368.625,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,qwen3-vl-235b-a22b,Interactive,3.9944289632075423,Queries/s,0.499,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,qwen3-vl-235b-a22b,Offline,129.35839172137014,Samples/s,16.17,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,qwen3-vl-235b-a22b,Server,104.57819163892032,Queries/s,13.072,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,wan-2.2-t2v-a14b,Offline,0.062188662827408765,Samples/s,0.008,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,wan-2.2-t2v-a14b,SingleStream,17.97718330692361,Latency (s),2.247,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,deepseek-r1,Interactive,240274.0,Tokens/s,3337.139,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,deepseek-r1,Offline,523790.0,Tokens/s,7274.861,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,deepseek-r1,Server,395940.0,Tokens/s,5499.167,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,gpt-oss-120b,Interactive,625205.0,Tokens/s,8683.403,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,gpt-oss-120b,Offline,883761.0,Tokens/s,12274.458,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,gpt-oss-120b,Server,899005.0,Tokens/s,12486.181,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,wan-2.2-t2v-a14b,Offline,0.4960942571652712,Samples/s,0.007,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB200-NVL72_GB200-186GB_aarch64x72_TRT,NVIDIA GB200,72,wan-2.2-t2v-a14b,SingleStream,5.731549943319444,Latency (s),0.08,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x288_TRT,NVIDIA GB300,288,deepseek-r1,Offline,2705130.0,Tokens/s,9392.812,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x288_TRT,NVIDIA GB300,288,deepseek-r1,Server,2028030.0,Tokens/s,7041.771,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,deepseek-r1,Interactive,253506.0,Tokens/s,3520.917,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,deepseek-r1,Offline,679740.0,Tokens/s,9440.833,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,deepseek-r1,Server,596944.0,Tokens/s,8290.889,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,gpt-oss-120b,Interactive,669305.0,Tokens/s,9295.903,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,gpt-oss-120b,Offline,1124500.0,Tokens/s,15618.056,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,gpt-oss-120b,Server,1120710.0,Tokens/s,15565.417,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,qwen3-vl-235b-a22b,Interactive,349.2921988473666,Queries/s,4.851,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,qwen3-vl-235b-a22b,Offline,1304.9852625797478,Samples/s,18.125,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,qwen3-vl-235b-a22b,Server,1210.48823482974,Queries/s,16.812,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,wan-2.2-t2v-a14b,Offline,0.6546111599325777,Samples/s,0.009,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,wan-2.2-t2v-a14b,SingleStream,5.807651162902777,Latency (s),0.081,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x8_TRT,NVIDIA GB300,8,deepseek-r1,Offline,75918.2,Tokens/s,9489.775,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x8_TRT,NVIDIA GB300,8,deepseek-r1,Server,67578.3,Tokens/s,8447.288,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x8_TRT,NVIDIA GB300,8,gpt-oss-120b,Offline,131619.0,Tokens/s,16452.375,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x8_TRT,NVIDIA GB300,8,gpt-oss-120b,Server,128173.0,Tokens/s,16021.625,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x8_TRT,NVIDIA GB300,8,llama2-70b-99.9,Offline,131464.0,Tokens/s,16433.0,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,GB300-NVL72_GB300-288GB_aarch64x8_TRT,NVIDIA GB300,8,llama2-70b-99.9,Server,127911.0,Tokens/s,15988.875,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,available,closed,Jetson-Thor,NVIDIA Jetson AGX Thor 128G,1,qwen3.6-27b,SingleStream,1466.007675716981,Latency (ms),1466.008,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,preview,closed,VR-NVL72_VR-288GB_aarch64x72_TRT,NVIDIA Vera Rubin,72,deepseek-r1,Interactive,652750.1447708113,Tokens/s,9065.974,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,preview,closed,VR-NVL72_VR-288GB_aarch64x72_TRT,NVIDIA Vera Rubin,72,deepseek-r1,Offline,1183326.8540322022,Tokens/s,16435.095,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,preview,closed,VR-NVL72_VR-288GB_aarch64x72_TRT,NVIDIA Vera Rubin,72,deepseek-r1,Server,1175890.2208168241,Tokens/s,16331.809,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,preview,closed,VR-NVL72_VR-288GB_aarch64x72_TRT,NVIDIA Vera Rubin,72,qwen3-vl-235b-a22b,Interactive,1306.6078446834506,Queries/s,18.147,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,preview,closed,VR-NVL72_VR-288GB_aarch64x72_TRT,NVIDIA Vera Rubin,72,qwen3-vl-235b-a22b,Offline,2392.6979194587702,Samples/s,33.232,False,False,mlperf-inf-v6.1-summary
+v6.1,NVIDIA,preview,closed,VR-NVL72_VR-288GB_aarch64x72_TRT,NVIDIA Vera Rubin,72,qwen3-vl-235b-a22b,Server,2323.2698417825063,Queries/s,32.268,False,False,mlperf-inf-v6.1-summary
+v6.1,Naeem Khoshnevis,rdi,closed,H200,NVIDIA H200-SXM-141GB,1,llama3.1-8b,Offline,7796.585132594509,Tokens/s,7796.585,False,False,mlperf-inf-v6.1-summary
+v6.1,Naeem Khoshnevis,rdi,closed,H200,NVIDIA H200-SXM-141GB,1,llama3.1-8b,Server,7376.597666232419,Tokens/s,7376.598,False,False,mlperf-inf-v6.1-summary
+v6.1,Nebius,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,deepseek-r1,Offline,56929.9,Tokens/s,7116.238,False,False,mlperf-inf-v6.1-summary
+v6.1,Nebius,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,deepseek-r1,Server,55869.0,Tokens/s,6983.625,False,False,mlperf-inf-v6.1-summary
+v6.1,Nebius,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,gpt-oss-120b,Offline,88491.0,Tokens/s,11061.375,False,False,mlperf-inf-v6.1-summary
+v6.1,Nebius,available,closed,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,gpt-oss-120b,Server,89856.3,Tokens/s,11232.038,False,False,mlperf-inf-v6.1-summary
+v6.1,Nebius,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Offline,69655.1,Tokens/s,8706.888,False,False,mlperf-inf-v6.1-summary
+v6.1,Nebius,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Server,63909.3,Tokens/s,7988.663,False,False,mlperf-inf-v6.1-summary
+v6.1,Nebius,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Offline,108529.0,Tokens/s,13566.125,False,False,mlperf-inf-v6.1-summary
+v6.1,Nebius,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Server,108124.0,Tokens/s,13515.5,False,False,mlperf-inf-v6.1-summary
+v6.1,Nebius,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,qwen3-vl-235b-a22b,Offline,131.47716300755746,Samples/s,16.435,False,False,mlperf-inf-v6.1-summary
+v6.1,Nebius,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,qwen3-vl-235b-a22b,Server,112.28582371293707,Queries/s,14.036,False,False,mlperf-inf-v6.1-summary
+v6.1,Nebius,available,closed,GB300-NVL72_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,qwen3-vl-235b-a22b,Offline,73.18605442300793,Samples/s,18.297,False,False,mlperf-inf-v6.1-summary
+v6.1,Nebius,available,closed,GB300-NVL72_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,qwen3-vl-235b-a22b,Server,64.61995222586359,Queries/s,16.155,False,False,mlperf-inf-v6.1-summary
+v6.1,Nebius,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,deepseek-r1,Offline,689961.0,Tokens/s,9582.792,False,False,mlperf-inf-v6.1-summary
+v6.1,Nebius,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,deepseek-r1,Server,603023.0,Tokens/s,8375.319,False,False,mlperf-inf-v6.1-summary
+v6.1,Nebius,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,gpt-oss-120b,Offline,1186750.0,Tokens/s,16482.639,False,False,mlperf-inf-v6.1-summary
+v6.1,Nebius,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,gpt-oss-120b,Server,1122490.0,Tokens/s,15590.139,False,False,mlperf-inf-v6.1-summary
+v6.1,Nebius,available,closed,GB300-NVL72_GB300-288GB_aarch64x8_TRT,NVIDIA GB300,8,gpt-oss-120b,Offline,132236.0,Tokens/s,16529.5,False,False,mlperf-inf-v6.1-summary
+v6.1,Nebius,available,closed,GB300-NVL72_GB300-288GB_aarch64x8_TRT,NVIDIA GB300,8,gpt-oss-120b,Server,127921.0,Tokens/s,15990.125,False,False,mlperf-inf-v6.1-summary
+v6.1,Nebius,available,closed,RTX_PRO_6000_PCIE_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,gpt-oss-120b,Offline,15738.5,Tokens/s,1967.312,False,False,mlperf-inf-v6.1-summary
+v6.1,Nebius,available,closed,RTX_PRO_6000_PCIE_96GBx8_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,8,gpt-oss-120b,Server,14784.3,Tokens/s,1848.037,False,False,mlperf-inf-v6.1-summary
+v6.1,Nebius,preview,closed,VR200-NVL72_aarch64x36,NVIDIA VR200,36,deepseek-r1,Offline,558802.8293934778,Tokens/s,15522.301,False,False,mlperf-inf-v6.1-summary
+v6.1,Nebius,preview,closed,VR200-NVL72_aarch64x36,NVIDIA VR200,36,deepseek-r1,Server,591368.312764167,Tokens/s,16426.898,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,1-node-1S-GNR_120C,N/A,0,llama3_1-8b,Offline,853.14,Tokens/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,1-node-1S-GNR_120C,N/A,0,llama3_1-8b,Server,324.995,Tokens/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,1-node-1S-GNR_120C,N/A,0,whisper,Offline,1099.64,Samples/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Offline,115567.0,Tokens/s,14445.875,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Server,109083.0,Tokens/s,13635.375,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Interactive,70421.7,Tokens/s,8802.712,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Offline,101553.0,Tokens/s,12694.125,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Server,100392.0,Tokens/s,12549.0,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,llama3.1-8b,Interactive,130625.0,Tokens/s,16328.125,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,llama3.1-8b,Offline,144321.0,Tokens/s,18040.125,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,llama3.1-8b,Server,148594.0,Tokens/s,18574.25,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,wan-2.2-t2v-a14b,Offline,0.0706215,Samples/s,0.009,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,wan-2.2-t2v-a14b,SingleStream,16.334597792,Latency (s),2.042,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Offline,70354.0,Tokens/s,8794.25,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Server,60745.5,Tokens/s,7593.188,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Offline,109931.0,Tokens/s,13741.375,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Server,100608.0,Tokens/s,12576.0,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Offline,108026.0,Tokens/s,13503.25,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Server,106696.0,Tokens/s,13337.0,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,qwen3-vl-235b-a22b,Interactive,3.9944621629556996,Queries/s,0.499,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,qwen3-vl-235b-a22b,Offline,124.38597378730044,Samples/s,15.548,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,GB300-NVL72_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,gpt-oss-120b,Offline,60745.8,Tokens/s,15186.45,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,GB300-NVL72_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,gpt-oss-120b,Server,59996.0,Tokens/s,14999.0,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,GB300-NVL72_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,llama2-70b-99.9,Offline,66001.9,Tokens/s,16500.475,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,GB300-NVL72_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,llama2-70b-99.9,Server,58991.9,Tokens/s,14747.975,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,GB300-NVL72_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,qwen3-vl-235b-a22b,Interactive,4.992209807647115,Queries/s,1.248,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,GB300-NVL72_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,qwen3-vl-235b-a22b,Offline,72.78618281809769,Samples/s,18.197,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,GB300-NVL72_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,qwen3-vl-235b-a22b,Server,64.60782589940354,Queries/s,16.152,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,GB300-NVL72_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,wan-2.2-t2v-a14b,Offline,0.013837221211163476,Samples/s,0.003,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,GB300-NVL72_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,wan-2.2-t2v-a14b,SingleStream,30.653359842875002,Latency (s),7.663,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,deepseek-r1,Interactive,235807.0,Tokens/s,3275.097,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,deepseek-r1,Offline,666613.0,Tokens/s,9258.514,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,deepseek-r1,Server,586852.0,Tokens/s,8150.722,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,gpt-oss-120b,Offline,1097620.0,Tokens/s,15244.722,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,gpt-oss-120b,Server,1092610.0,Tokens/s,15175.139,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,qwen3-vl-235b-a22b,Offline,1297.4909412305838,Samples/s,18.021,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,qwen3-vl-235b-a22b,Server,1146.388942892591,Queries/s,15.922,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,wan-2.2-t2v-a14b,Offline,0.3997628673298144,Samples/s,0.006,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,GB300-NVL72_GB300-288GB_aarch64x72_TRT,NVIDIA GB300,72,wan-2.2-t2v-a14b,SingleStream,5.895425553486111,Latency (s),0.082,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,GB300-NVL72_GB300-288GB_aarch64x8_TRT,NVIDIA GB300,8,deepseek-r1,Offline,77031.7,Tokens/s,9628.962,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,GB300-NVL72_GB300-288GB_aarch64x8_TRT,NVIDIA GB300,8,deepseek-r1,Server,68138.0,Tokens/s,8517.25,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,GB300-NVL72_GB300-288GB_aarch64x8_TRT,NVIDIA GB300,8,llama2-70b-99.9,Offline,132253.0,Tokens/s,16531.625,False,False,mlperf-inf-v6.1-summary
+v6.1,Oracle,available,closed,GB300-NVL72_GB300-288GB_aarch64x8_TRT,NVIDIA GB300,8,llama2-70b-99.9,Server,127984.0,Tokens/s,15998.0,False,False,mlperf-inf-v6.1-summary
+v6.1,Quanta_Cloud_Technology,available,closed,1-node-2S-GNR_86C,N/A,0,llama3_1-8b,Offline,1170.51,Tokens/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Quanta_Cloud_Technology,available,closed,1-node-2S-GNR_86C,N/A,0,llama3_1-8b,Server,516.012,Tokens/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Quanta_Cloud_Technology,available,closed,1-node-2S-GNR_86C,N/A,0,rgat,Offline,15633.3,Samples/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Quanta_Cloud_Technology,available,closed,1-node-2S-GNR_86C,N/A,0,whisper,Offline,1548.1,Samples/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Quanta_Cloud_Technology,available,closed,1-node-4x-BMG-B70,Intel(R) Arc(TM) Pro B70,4,llama3_1-8b,Offline,4977.67,Tokens/s,1244.418,False,False,mlperf-inf-v6.1-summary
+v6.1,Quanta_Cloud_Technology,available,closed,1-node-4x-BMG-B70,Intel(R) Arc(TM) Pro B70,4,llama3_1-8b,Server,4122.73,Tokens/s,1030.682,False,False,mlperf-inf-v6.1-summary
+v6.1,Quanta_Cloud_Technology,available,closed,1-node-4x-BMG-B70,Intel(R) Arc(TM) Pro B70,4,whisper,Offline,5401.23,Samples/s,1350.307,False,False,mlperf-inf-v6.1-summary
+v6.1,Quanta_Cloud_Technology,available,closed,D75H-10U_B300-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Offline,69841.6,Tokens/s,8730.2,False,False,mlperf-inf-v6.1-summary
+v6.1,Quanta_Cloud_Technology,available,closed,D75H-10U_B300-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Server,59622.2,Tokens/s,7452.775,False,False,mlperf-inf-v6.1-summary
+v6.1,Quanta_Cloud_Technology,available,closed,D75H-10U_B300-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Offline,108293.0,Tokens/s,13536.625,False,False,mlperf-inf-v6.1-summary
+v6.1,Quanta_Cloud_Technology,available,closed,D75H-10U_B300-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Server,100183.0,Tokens/s,12522.875,False,False,mlperf-inf-v6.1-summary
+v6.1,Quanta_Cloud_Technology,available,closed,D75H-10U_B300-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Offline,113985.0,Tokens/s,14248.125,False,False,mlperf-inf-v6.1-summary
+v6.1,Quanta_Cloud_Technology,available,closed,D75H-10U_B300-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Server,106285.0,Tokens/s,13285.625,False,False,mlperf-inf-v6.1-summary
+v6.1,Quanta_Cloud_Technology,available,closed,D75H-10U_B300-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,qwen3-vl-235b-a22b,Offline,131.7949949301423,Samples/s,16.474,False,False,mlperf-inf-v6.1-summary
+v6.1,Quanta_Cloud_Technology,available,closed,D75H-10U_B300-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,qwen3-vl-235b-a22b,Server,104.81182396432094,Queries/s,13.101,False,False,mlperf-inf-v6.1-summary
+v6.1,Quanta_Cloud_Technology,available,closed,D75H-10U_B300-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,whisper,Offline,45408.2,Samples/s,5676.025,False,False,mlperf-inf-v6.1-summary
+v6.1,RedHat_Intel,available,closed,1-node-2S-GNR_96C,N/A,0,llama3_1-8b,Offline,1507.21,Tokens/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,RedHat_Intel,available,closed,1-node-2S-GNR_96C,N/A,0,llama3_1-8b,Server,644.788,Tokens/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,RedHat_Intel,available,closed,1-node-2S-GNR_96C,N/A,0,whisper,Offline,1966.11,Samples/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,RedHat_Supermicro,available,closed,GB200-NVL4-192GB_aarch64x4_VLLM,NVIDIA GB200,4,qwen3-vl-235b-a22b,Offline,58.07798401246531,Samples/s,14.519,False,False,mlperf-inf-v6.1-summary
+v6.1,RedHat_Supermicro,available,closed,GB200-NVL4-192GB_aarch64x4_VLLM,NVIDIA GB200,4,qwen3-vl-235b-a22b,Server,50.683789589484135,Queries/s,12.671,False,False,mlperf-inf-v6.1-summary
+v6.1,RedHat_Supermicro,available,closed,GB200-NVL4_186GB_Openshift_VLLM,NVIDIA GB200,4,gpt-oss-120b,Offline,61205.6,Tokens/s,15301.4,False,False,mlperf-inf-v6.1-summary
+v6.1,RedHat_Supermicro,available,closed,GB200-NVL4_186GB_Openshift_VLLM,NVIDIA GB200,4,gpt-oss-120b,Server,51095.2,Tokens/s,12773.8,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,1-node-2S-GNR_128C,N/A,0,llama3_1-8b,Offline,1833.97,Tokens/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,1-node-2S-GNR_128C,N/A,0,llama3_1-8b,Server,1101.19,Tokens/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,1-node-2S-GNR_128C,N/A,0,whisper,Offline,2248.15,Samples/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,1-node-2S-GNR_86C,N/A,0,llama3_1-8b,Offline,1189.89,Tokens/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,1-node-2S-GNR_86C,N/A,0,llama3_1-8b,Server,516.059,Tokens/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,1-node-2S-GNR_86C,N/A,0,rgat,Offline,13273.7,Samples/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,1-node-2S-GNR_86C,N/A,0,whisper,Offline,1477.4,Samples/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,1-node-4S-GNR_86C,N/A,0,llama3_1-8b,Offline,2063.24,Tokens/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,1-node-4S-GNR_86C,N/A,0,llama3_1-8b,Server,966.241,Tokens/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,1-node-4S-GNR_86C,N/A,0,whisper,Offline,2881.28,Samples/s,,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,1-node-4x-BMG-B70,Intel(R) Arc(TM) Pro B70,4,gpt-oss-120b,Offline,2063.93,Tokens/s,515.982,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,1-node-4x-BMG-B70,Intel(R) Arc(TM) Pro B70,4,gpt-oss-120b,Server,1351.13,Tokens/s,337.783,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,1-node-4x-BMG-B70,Intel(R) Arc(TM) Pro B70,4,llama2-70b-99.9,Offline,2484.14,Tokens/s,621.035,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,1-node-4x-BMG-B70,Intel(R) Arc(TM) Pro B70,4,llama2-70b-99.9,Server,1759.95,Tokens/s,439.988,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,1-node-4x-BMG-B70,Intel(R) Arc(TM) Pro B70,4,llama3_1-8b,Offline,4596.62,Tokens/s,1149.155,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,1-node-4x-BMG-B70,Intel(R) Arc(TM) Pro B70,4,llama3_1-8b,Server,4208.73,Tokens/s,1052.182,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,1-node-4x-BMG-B70,Intel(R) Arc(TM) Pro B70,4,whisper,Offline,5854.85,Samples/s,1463.713,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Offline,117005.0,Tokens/s,14625.625,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,gpt-oss-120b,Server,109184.0,Tokens/s,13648.0,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Interactive,73181.5,Tokens/s,9147.688,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Offline,102243.0,Tokens/s,12780.375,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,llama2-70b-99.9,Server,103032.0,Tokens/s,12879.0,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,llama3.1-8b,Offline,159060.0,Tokens/s,19882.5,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,8xMI355X_2xEPYC-9575F,AMD Instinct MI355X 288GB HBM3e,8,llama3.1-8b,Server,148710.0,Tokens/s,18588.75,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,AS-8126GS-NB3RT_B300-SXM-288GB_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Offline,69830.0,Tokens/s,8728.75,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,AS-8126GS-NB3RT_B300-SXM-288GB_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Server,61164.9,Tokens/s,7645.613,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,AS-8126GS-NB3RT_B300-SXM-288GB_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Offline,108727.0,Tokens/s,13590.875,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,AS-8126GS-NB3RT_B300-SXM-288GB_TRT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Server,107288.0,Tokens/s,13411.0,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,AS-8126GS-NB3RT_B300-SXM-288GB_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Offline,110802.0,Tokens/s,13850.25,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,AS-8126GS-NB3RT_B300-SXM-288GB_TRT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Server,106872.0,Tokens/s,13359.0,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,SYS-822GS-NB3RT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Offline,69104.0,Tokens/s,8638.0,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,SYS-822GS-NB3RT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Server,66754.3,Tokens/s,8344.288,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,SYS-822GS-NB3RT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Offline,107851.0,Tokens/s,13481.375,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,SYS-822GS-NB3RT,NVIDIA B300-SXM-270GB,8,gpt-oss-120b,Server,107205.0,Tokens/s,13400.625,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,SYS-822GS-NB3RT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Offline,111247.0,Tokens/s,13905.875,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,SYS-822GS-NB3RT,NVIDIA B300-SXM-270GB,8,llama2-70b-99.9,Server,109848.0,Tokens/s,13731.0,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,SYS-822GS-NB3RT,NVIDIA B300-SXM-270GB,8,qwen3-vl-235b-a22b,Offline,128.90612412004543,Samples/s,16.113,False,False,mlperf-inf-v6.1-summary
+v6.1,Supermicro,available,closed,SYS-822GS-NB3RT,NVIDIA B300-SXM-270GB,8,qwen3-vl-235b-a22b,Server,111.77383650675426,Queries/s,13.972,False,False,mlperf-inf-v6.1-summary
+v6.1,TTA,available,closed,DeepGadget_dg5W_RTXPro6000_96GBx4_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,llama3.1-8b,Offline,24511.8,Tokens/s,6127.95,False,False,mlperf-inf-v6.1-summary
+v6.1,TTA,available,closed,DeepGadget_dg5W_RTXPro6000_96GBx4_TRT,NVIDIA RTX PRO 6000 Blackwell Server Edition,4,llama3.1-8b,Server,24510.5,Tokens/s,6127.625,False,False,mlperf-inf-v6.1-summary
+v6.1,VibeHPC,available,closed,B300-SXM-270GBx1_TRT,NVIDIA B300-SXM-270GB,1,gpt-oss-120b,Offline,14130.6,Tokens/s,14130.6,False,False,mlperf-inf-v6.1-summary
+v6.1,VibeHPC,available,closed,B300-SXM-270GBx1_TRT,NVIDIA B300-SXM-270GB,1,gpt-oss-120b,Server,13854.0,Tokens/s,13854.0,False,False,mlperf-inf-v6.1-summary
+v6.1,VibeHPC,available,closed,B300-SXM-270GBx1_TRT,NVIDIA B300-SXM-270GB,1,llama2-70b-99.9,Offline,14636.8,Tokens/s,14636.8,False,False,mlperf-inf-v6.1-summary
+v6.1,VibeHPC,available,closed,B300-SXM-270GBx1_TRT,NVIDIA B300-SXM-270GB,1,llama2-70b-99.9,Server,14495.6,Tokens/s,14495.6,False,False,mlperf-inf-v6.1-summary
+v6.1,VibeHPC,available,closed,B300-SXM-270GBx1_TRT,NVIDIA B300-SXM-270GB,1,llama3.1-8b,Offline,21266.1,Tokens/s,21266.1,False,False,mlperf-inf-v6.1-summary
+v6.1,VibeHPC,available,closed,B300-SXM-270GBx1_TRT,NVIDIA B300-SXM-270GB,1,llama3.1-8b,Server,20420.4,Tokens/s,20420.4,False,False,mlperf-inf-v6.1-summary
+v6.1,VibeHPC,available,closed,B300-SXM-270GBx1_TRT,NVIDIA B300-SXM-270GB,1,whisper,Offline,7058.95,Samples/s,7058.95,False,False,mlperf-inf-v6.1-summary
+v6.1,VibeHPC,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Offline,36639.6,Tokens/s,4579.95,False,False,mlperf-inf-v6.1-summary
+v6.1,VibeHPC,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,deepseek-r1,Server,33415.2,Tokens/s,4176.9,False,False,mlperf-inf-v6.1-summary
+v6.1,VibeHPC,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama3.1-8b,Offline,161767.0,Tokens/s,20220.875,False,False,mlperf-inf-v6.1-summary
+v6.1,VibeHPC,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,llama3.1-8b,Server,156867.0,Tokens/s,19608.375,False,False,mlperf-inf-v6.1-summary
+v6.1,VibeHPC,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,wan-2.2-t2v-a14b,Offline,0.0783824,Samples/s,0.01,False,False,mlperf-inf-v6.1-summary
+v6.1,VibeHPC,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,wan-2.2-t2v-a14b,SingleStream,21.279754716,Latency (s),2.66,False,False,mlperf-inf-v6.1-summary
+v6.1,VibeHPC,available,closed,B300-SXM-270GBx8_TRT,NVIDIA B300-SXM-270GB,8,whisper,Offline,53267.2,Samples/s,6658.4,False,False,mlperf-inf-v6.1-summary
+v6.1,Wiwynn,available,closed,GB300-NVL72_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,gpt-oss-120b,Offline,63990.5,Tokens/s,15997.625,False,False,mlperf-inf-v6.1-summary
+v6.1,Wiwynn,available,closed,GB300-NVL72_GB300-288GB_aarch64x4_TRT,NVIDIA GB300,4,gpt-oss-120b,Server,60466.2,Tokens/s,15116.55,False,False,mlperf-inf-v6.1-summary
+v6.1,AMD,available,open,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X,8,dlrm-v3,Offline,16363.0,Samples/s,2045.375,False,False,mlperf-inf-v6.1-summary
+v6.1,AMD,available,open,8xMI355X_2xEPYC_9575F,AMD Instinct MI355X,8,dlrm-v3,Server,16194.4,Queries/s,2024.3,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,open,HPE_GB200-NVL72_GB200-186GB_aarch64x16_TRT,NVIDIA GB200,16,deepseek-r1,Offline,126223.0,Tokens/s,7888.938,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,open,HPE_GB200-NVL72_GB200-186GB_aarch64x32_TRT,NVIDIA GB200,32,deepseek-r1,Offline,245352.0,Tokens/s,7667.25,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,open,HPE_GB200-NVL72_GB200-186GB_aarch64x56_TRT,NVIDIA GB200,56,deepseek-r1,Offline,336125.0,Tokens/s,6002.232,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,open,HPE_PROLIANT_DL345_GEN12_RTX_PRO_4500_PCIE_32GBx4_TRT_open,NVIDIA RTX PRO 4500 Blackwell-PCIe-32GB,4,llama3.1-8b-edge,Offline,9557.69,Tokens/s,2389.423,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,open,HPE_PROLIANT_DL345_GEN12_RTX_PRO_4500_PCIE_32GBx4_TRT_open,NVIDIA RTX PRO 4500 Blackwell-PCIe-32GB,4,llama3.1-8b-edge,SingleStream,1203.785699,Latency (ms),300.946,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,open,HPE_PROLIANT_DL380_RTX_PRO_4500_PCIE_32GBx1_TRT_open,NVIDIA RTX PRO 4500 Blackwell-PCIe-32GB,1,resnet50,multistream,5.030642,Latency (ms),5.031,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,open,HPE_PROLIANT_DL380_RTX_PRO_4500_PCIE_32GBx1_TRT_open,NVIDIA RTX PRO 4500 Blackwell-PCIe-32GB,1,resnet50,singlestream,1.480867,Latency (ms),1.481,False,False,mlperf-inf-v6.1-summary
+v6.1,HPE,available,open,HPE_XD690_B300_SXM_270GBx8_TRT_open,NVIDIA B300-SXM-270GB,8,deepseek-r1,Offline,71053.4,Tokens/s,8881.675,False,False,mlperf-inf-v6.1-summary
+v6.1,Krai,available,open,h200,NVIDIA H200-SXM-141GB,8,qwen3-vl-235b-a22b,Offline,9.221680429087034,Samples/s,1.153,False,False,mlperf-inf-v6.1-summary
+v6.1,Lambda,available,open,B200-SXM-180GBx8_SGLANG,NVIDIA B200-SXM-180GB,8,qwen3.6-27b,SingleStream,770.827765960278,Latency (ms),96.353,False,False,mlperf-inf-v6.1-summary
+v6.1,Orrick Industries LLC,rdi,open,b200_6x,NVIDIA B200-SXM-180GB,6,llama3.1-8b,Offline,274927.0,Tokens/s,45821.167,False,False,mlperf-inf-v6.1-summary
+v6.1,Orrick Industries LLC,rdi,open,b200_l2_6x,NVIDIA B200-SXM-180GB,6,llama2-70b-99.9,Offline,130928.0,Tokens/s,21821.333,False,False,mlperf-inf-v6.1-summary
+v6.1,ScitiX,available,open,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,deepseek-r1,Offline,60410.9,Tokens/s,7551.363,False,False,mlperf-inf-v6.1-summary
+v6.1,ScitiX,available,open,B200-SXM-180GBx8_TRT,NVIDIA B200-SXM-180GB,8,deepseek-r1,Server,59668.3,Tokens/s,7458.538,False,False,mlperf-inf-v6.1-summary

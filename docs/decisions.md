@@ -45,6 +45,7 @@ Reasoning fields marked _(author)_ are for Jin Lin to fill in their own words.
   number they use.
 - Why it mattered: vendor pages omit facts the question set relies on (Groq SRAM size; NVIDIA publishes B200 figures
   only per 8-GPU system), and Groq's product briefs and ISCA paper now return 404 on groq.com.
-- Already found: Cerebras's own pages disagree with each other (chip page "250 petaflops", WSE-3 press release
-  "125 petaflops"). Candidate for a definitional-trap gold item.
+- Correction (same day): Cerebras's "250 petaflops" (chip page) vs "125 petaflops" (WSE-3 press release) is not a
+  contradiction. The chip page now describes a newer part, the WSE-3 Turbo (in the CS-4); the CS-3 datasheet
+  confirms WSE-3 = 125 PF FP16, *sparse*. Still a trap: a retriever that matches "WSE-3" will pull both.
 - Reasoning: _(author)_

@@ -1,3 +1,4 @@
 corpus/raw/
 __pycache__/
 .venv/
+corpus/text/
